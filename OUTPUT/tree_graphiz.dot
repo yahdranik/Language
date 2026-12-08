@@ -1,0 +1,47 @@
+/* Auto generate code */
+
+digraph G {
+bgcolor="#fbecff";
+forcelabels=true;
+ordering=out;
+nodesep=1.;
+ranksep=1.;
+node [fontsize=12, shape=box, style="filled, rounded", color="#4a3056", fontname="DejaVu Sans"];
+edge [labelfloat=false];
+
+n0x70d6c71e0150 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x70d6c71e0150</td>
+</tr>
+<tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
+</tr>
+<tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
+</tr>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x70d6c71e00d0</td>
+  <td><b>RIGHT:</b> 0x70d6c71e0110</td>
+</tr>
+</table>>];
+n0x70d6c71e00d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x70d6c71e00d0</td>
+</tr>
+<tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
+</tr>
+<tr>  <td colspan="2" border="1" sides="b"><b>Шелли</b></td>
+</tr>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> (nil)</td>
+  <td><b>RIGHT:</b> (nil)</td>
+</tr>
+</table>>];
+n0x70d6c71e0110 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x70d6c71e0110</td>
+</tr>
+<tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
+</tr>
+<tr>  <td colspan="2" border="1" sides="b"><b>5</b></td>
+</tr>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> (nil)</td>
+  <td><b>RIGHT:</b> (nil)</td>
+</tr>
+</table>>];
+n0x70d6c71e0150 -> n0x70d6c71e00d0;
+n0x70d6c71e0150 -> n0x70d6c71e0110;
+}
