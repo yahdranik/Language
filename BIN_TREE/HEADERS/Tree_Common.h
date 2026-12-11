@@ -9,7 +9,7 @@
 #define DEBUG
 
 const size_t MAX_FILE_SIZE = 1024;
-const size_t COUNT_DIF_COMANDS = 21;
+const size_t COUNT_DIF_COMANDS = 27;
 const size_t COUNT_BINARY_OPERS = 6;
 
 typedef uint32_t error_flags_t;
@@ -48,7 +48,14 @@ enum node_ops
 
 // Операторы
     NODE_COND   = 19,
-    NODE_ASSIGN = 20
+    NODE_ASSIGN = 20,
+    NODE_SEQ    = 21,
+    NODE_QUEST  = 22,
+    NODE_BUSH   = 23,
+    NODE_LBR    = 24,
+    NODE_RBR    = 25,
+    NODE_END    = 26,
+    NODE_EOF    = 27
 };
 
 struct node_t
@@ -102,12 +109,13 @@ enum runtime_tree_error_codes
 enum syntax_tree_error_codes
 {
     TREE_INCORRECT_NODE_TYPE = 1<<12,
-    TREE_INCORRECT_NODE    = 1<<13,
-    FILE_TREE_SYNTAX_ERROR = 1<<14,
-    TREE_INCORRECT_OPER    = 1<<15
+    TREE_INCORRECT_NODE      = 1<<13,
+    FILE_TREE_SYNTAX_ERROR   = 1<<14,
+    TREE_INCORRECT_OPER      = 1<<15
 };
 
 static const char* const names_opers[] = {"+", "-", "/", "*", "^", "log", "ln", "sin", "cos", "tg",
-                                          "ctg", "arcsin", "arccos", "arctg", "arcctg", "exp", "sh", "ch", "th", "Крысить", "купил пассивку"};
+                                          "ctg", "arcsin", "arccos", "arctg", "arcctg", "exp", "sh", "ch", "th", "Крысить", "купил пассивку", ";",
+                                          "?", "куст", "(", ")", "Выйти из игры"};
 
 #endif

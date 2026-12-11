@@ -1,4 +1,4 @@
-#include "File_Ops.h"
+#include "Syntactic.h"
 
 // TODO: обяз сделать отдельный файл с грамматикой и добавить notes к каждой функции
 //TODO: обработка ошибок 
@@ -45,11 +45,11 @@ int main()
 
 node_t* General(tree_t* tree, char** pointer)
 {
-    node_t* node = Try_Get_Operation(tree, pointer);
-    if (**pointer != '$')
+    node_t* node = NULL;
+
+    while(strncmp(*pointer, "Выйти из игры", strlen("Выйти из игры")) != 0)
     {
-        Syntax_Error(pointer);
-        return node;
+        node = Try_Get_Operation(tree, pointer);
     }
 
     (*pointer)++;
