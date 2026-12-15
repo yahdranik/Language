@@ -1,37 +1,6 @@
-#include "Lexical.h"
+#include "../HEADERS/Lexical.h"
 
 // ? нужен ли сюда дсл если не используются вложенные формулы
-
-int main()
-{
-    setlocale(LC_ALL, "Russian");
-
-    FILE* code = fopen(INPUT_FILE, "r");
-    if (code == NULL)
-    {
-        perror("File INPUT don`t open\n");
-        return -1;
-    }
-    
-    char* buffer = {};
-    tree_t tree = {};
-
-    if (read_from_file(code, &tree, &buffer, INPUT_FILE) == TREE_ERROR)
-    {
-        fclose(code);
-        printf("Reading from file to buffer failed\n");
-        return -1;
-    }
-    fclose(code);         
-
-    tokens_t tokens = {};
-    tokens_init(&tree, &tokens);
-    lex(&tree, &tokens, buffer);
-
-    print_tokens(&tokens);
-    destroy_tokens(&tree, &tokens);
-    free(buffer);
-}
 
 tree_error_t tokens_init(tree_t* tree, tokens_t* tokens)
 {

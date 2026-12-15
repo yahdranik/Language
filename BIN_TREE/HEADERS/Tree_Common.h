@@ -116,6 +116,6 @@ enum syntax_tree_error_codes
 
 static const char* const names_opers[] = {"+", "-", "/", "*", "^", "log", "ln", "sin", "cos", "tg",
                                           "ctg", "arcsin", "arccos", "arctg", "arcctg", "exp", "sh", "ch", "th", "Крысить", "купил пассивку", ";",
-                                          "?", "куст", "(", ")", "Выйти из игры"};
+                                          "?", "куст", "(", ")", "Выйти из игры", "EOF"};
 
 #endif

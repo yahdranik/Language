@@ -5,10 +5,10 @@
 #include <string.h>
 #include <iostream>
 
-#include "../BIN_TREE/HEADERS/Tree_Common.h"
-#include "../BIN_TREE/HEADERS/Tree_Init_Ops.h"
-#include "../BIN_TREE/HEADERS/Tree_Fill_Ops.h"
-#include "../BIN_TREE/HEADERS/Tree_Print_Ops.h"
+#include "../../BIN_TREE/HEADERS/Tree_Common.h"
+#include "../../BIN_TREE/HEADERS/Tree_Init_Ops.h"
+#include "../../BIN_TREE/HEADERS/Tree_Fill_Ops.h"
+#include "../../BIN_TREE/HEADERS/Tree_Print_Ops.h"
 
 #include "Parsing_Common.h"
 

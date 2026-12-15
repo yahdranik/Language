@@ -1,29 +1,137 @@
 Dump was summoned in
-      file: == ./PARSING/File_Ops.cpp ==
-      function: == main ==
-      line: == 41 ==
+      file: == PARSING/SOURCE/Syntactic.cpp ==
+      function: == General ==
+      line: == 35 ==
 
 Current parametres:
 ====== struct TREE_T ======
-       tree: [0x7096c5df0060]
-       root: [0x70d6c71e0150]
+       tree: [0x7765638f0040]
+       root: [0x77a564be0810]
 
 
 ===== DATA =====
-node [ 0x70d6c71e0150 ]
+node [ 0x77a564be0810 ]
+value: ;
+left node [ 0x77a564be07d0 ]
+right node [ 0x77a564be0490 ]
+
+
+node [ 0x77a564be07d0 ]
+value: ;
+left node [ 0x77a564be00d0 ]
+right node [ 0x77a564be0190 ]
+
+
+node [ 0x77a564be00d0 ]
 value: купил пассивку
-left node [ 0x70d6c71e00d0 ]
-right node [ 0x70d6c71e0110 ]
+left node [ 0x77a564be0090 ]
+right node [ 0x77a564be0110 ]
 
 
-node [ 0x70d6c71e00d0 ]
+node [ 0x77a564be0090 ]
 value: Шелли
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x70d6c71e0110 ]
+node [ 0x77a564be0110 ]
 value: 5
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0190 ]
+value: купил пассивку
+left node [ 0x77a564be0150 ]
+right node [ 0x77a564be0350 ]
+
+
+node [ 0x77a564be0150 ]
+value: Кольт
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0350 ]
+value: /
+left node [ 0x77a564be02d0 ]
+right node [ 0x77a564be0390 ]
+
+
+node [ 0x77a564be02d0 ]
+value: *
+left node [ 0x77a564be01d0 ]
+right node [ 0x77a564be0310 ]
+
+
+node [ 0x77a564be01d0 ]
+value: sin
+left node [ 0x77a564be0250 ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0250 ]
+value: 30
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0310 ]
+value: 5
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0390 ]
+value: ln
+left node [ 0x77a564be0410 ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0410 ]
+value: 5
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0490 ]
+value: Крысить
+left node [ 0x77a564be0550 ]
+right node [ 0x77a564be0690 ]
+
+
+node [ 0x77a564be0550 ]
+value: -
+left node [ 0x77a564be0510 ]
+right node [ 0x77a564be0590 ]
+
+
+node [ 0x77a564be0510 ]
+value: Шелли
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0590 ]
+value: Кольт
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be0690 ]
+value: купил пассивку
+left node [ 0x77a564be0650 ]
+right node [ 0x77a564be06d0 ]
+
+
+node [ 0x77a564be0650 ]
+value: Булл
+left node [ (nil) ]
+right node [ (nil) ]
+
+
+node [ 0x77a564be06d0 ]
+value: 67
 left node [ (nil) ]
 right node [ (nil) ]
 

@@ -10,7 +10,7 @@
 #define HTML_FILE "OUTPUT/graph_tree_dump.html"
 
 #define TREE_DUMP(tree) do {                                            \
-    FILE* html = fopen("TESTS/dump_html.html", "a");                 \
+    FILE* html = fopen("OUTPUT/LOGS/dump_html.html", "a");                 \
     tree_dump(html, tree, __FILE__, __FUNCTION__, __LINE__);            \
     if (html != NULL) fclose(html);                                     \
 } while(0)  

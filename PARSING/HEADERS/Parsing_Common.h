@@ -2,7 +2,7 @@
 #define PARSING_COMMON_H
 
 #include <stdio.h>
-#include "../BIN_TREE/HEADERS/Tree_Common.h"
+#include "../../BIN_TREE/HEADERS/Tree_Common.h"
 #define INPUT_FILE "TESTS/correct_tests.txt"
 
 struct tokens_t

@@ -279,6 +279,5 @@ tree_error_t tree_destroy(tree_t* tree)
 
 bool is_unary_oper(node_t* node)
 {
-    return node != NULL && node->type == NODE_OPER
-           && node->value.oper >= COUNT_BINARY_OPERS && node->value.oper < NODE_COND;
+    return node != NULL && node->type == NODE_OPER && node->value.oper >= COUNT_BINARY_OPERS && node->value.oper <  NODE_COND;
 }

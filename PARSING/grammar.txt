@@ -1,15 +1,16 @@
 ---------------------------- GRAMAR ----------------------------
 
 General                 ::=  Operation+ "Выйти из игры"                                                            ------- Lower Priority -------
-Operation               ::=  Condition | Assignment
-Condition               ::=  "Крысить" "?" Sum_Sub_Expression "?" "куст" Operation* "куст"
+Operation               ::=  Condition | Cycle | Assignment 
+Condition               ::=  "Крысить" "?" Sum_Sub_Expression "?" { "куст" Operation* "куст" |
+                                                                    "Тимимся" "куст" Operation* "куст"}
+Cycle                   ::=  "Играть снова" 
 Assignment              ::=  Variable "купил пассивку" Sum_Sub_Expression
 Sum_Sub_Expression      ::=  Mul_Div_Expression { ("+" | "-") Mul_Div_Expression }
 Mul_Div_Expression      ::=  Bracket_Expression { ("*" | "/") Bracket_Expression }
 Function                ::=  ("ln" | "sin" | "cos" | "tg" | "ctg" |"arcsin" | "arccos" | "arctg" |
                               "arcctg" | "exp" | "sh" | "ch" | "th") "(" Sum_Sub_Expression ")"
 Bracket_Expression      ::=  "(" Sum_Sub_Expression ")" | Number | Variable | Function
-
 
 Variable                ::=  ["8-Бит", "Эмбер", "Анджело", "Эш", "Барли", "Беа", "Белль", "Берри", "Биби",
                                "Бо", "Бонни", "Брок", "Булл", "Бастер", "Базз", "Байрон", "Карл", "Чарли", 
