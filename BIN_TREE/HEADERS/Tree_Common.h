@@ -48,7 +48,7 @@ enum node_ops
     NODE_CH     = 17,
     NODE_TH     = 18,
 
-// Операторы
+// Операторы по ключевым словам 
     NODE_COND      = 19,
     NODE_ELSE      = 20,
     NODE_ASSIGN    = 21,

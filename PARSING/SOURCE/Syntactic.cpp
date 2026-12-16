@@ -3,11 +3,30 @@
 // General ::= {Definition_Function | Operation}+ "Выйти из бравла" 
 tree_error_t General(tree_t* tree, tokens_t* tokens)
 {
+    if (tree == NULL || tokens == NULL || tokens->data == NULL) return TREE_ERROR;
+
     node_t* node = NULL;
     node_t* token = tokens->data[tokens->ptr];
 
+    if (token == NULL)
+        return TREE_ERROR;
+
+    if (token->type == NODE_OPER && token->value.oper == NODE_DEF_FUNC)
+    {
+        node = Try_Get_Definition_Function(tree, tokens);
+    }
+    else
+    {
+        node = Try_Get_Operation(tree, tokens);
+    }
+    if (node == NULL) return TREE_ERROR;
+
+    token = tokens->data[tokens->ptr];
     while (!(token->type == NODE_OPER && token->value.oper == NODE_END))
     {
+        if (token == NULL)
+            return TREE_ERROR;
+
         if (token->type == NODE_OPER && token->value.oper == NODE_EOF)
         {
             Syntax_Error(tree, tokens);
@@ -24,6 +43,9 @@ tree_error_t General(tree_t* tree, tokens_t* tokens)
             next = Try_Get_Operation(tree, tokens);
         }
 
+        if (next == NULL)
+            return TREE_ERROR;
+
         if (node == NULL)
         {
             node = next;
@@ -31,7 +53,13 @@ tree_error_t General(tree_t* tree, tokens_t* tokens)
         else
         {
             node_t* seq = NULL;
-            node_create_oper(tree, &seq, NODE_SEQ);
+
+            if (node_create_oper(tree, &seq, NODE_SEQ) == TREE_ERROR)
+            {
+                tree->error |= TREE_NODE_CREATE_FAIL;
+                return TREE_ERROR;
+            }
+
             seq->left = node;
             seq->right = next;
             node = seq;
@@ -39,14 +67,12 @@ tree_error_t General(tree_t* tree, tokens_t* tokens)
 
         token = tokens->data[tokens->ptr];
     }
+    if (node_destroy(tree, &tokens->data[tokens->ptr]) == TREE_ERROR) return TREE_ERROR;
 
-    node_destroy(tree, &tokens->data[tokens->ptr]);
     (tokens->ptr)++;
-
     tree->root = node;
 
     TREE_DUMP(tree);
-
     return TREE_SUCCESS;
 }
 
@@ -321,10 +347,15 @@ node_t* Try_Get_Condition(tree_t* tree, tokens_t* tokens)
 // Assignment  ::=  Variable "купил пассивку" Sum_Sub_Expression
 node_t* Try_Get_Assignment(tree_t* tree, tokens_t* tokens)
 {
-    node_t* node_1 = Try_Get_Variable(tree, tokens);                            // NOTE: переменная 
-    node_t* token = tokens->data[tokens->ptr];
+    if (tree == NULL || tokens == NULL || tokens->data == NULL) return NULL;
 
-    if (!(token->type == NODE_OPER && token->value.oper == NODE_ASSIGN))        // NOTE: купил пассивку
+    node_t* node_1 = Try_Get_Variable(tree, tokens);
+    if (node_1 == NULL) return NULL;
+
+    node_t* token = tokens->data[tokens->ptr];
+    if (token == NULL) return Syntax_Error(tree, tokens);
+
+    if (!(token->type == NODE_OPER && token->value.oper == NODE_ASSIGN))
     {
         return Syntax_Error(tree, tokens);
     }
@@ -333,7 +364,8 @@ node_t* Try_Get_Assignment(tree_t* tree, tokens_t* tokens)
     tokens->data[tokens->ptr] = NULL;
     (tokens->ptr)++;
 
-    node_t* node_2 = Try_Get_Sum_Sub_Expression(tree, tokens);                  // NOTE: выражение, которое присваивается
+    node_t* node_2 = Try_Get_Sum_Sub_Expression(tree, tokens);
+    if (node_2 == NULL) return NULL;
 
     par_node->left = node_1;
     par_node->right = node_2;
@@ -349,7 +381,6 @@ node_t* Try_Get_Cycle(tree_t* tree, tokens_t* tokens)
     (tokens->ptr)++;
 
     node_t* token = tokens->data[tokens->ptr];
-
     if (!(token->type == NODE_OPER && token->value.oper == NODE_QUEST))
     {
         return Syntax_Error(tree, tokens);
@@ -361,7 +392,6 @@ node_t* Try_Get_Cycle(tree_t* tree, tokens_t* tokens)
     node_t* node_1 = Try_Get_Comparison_Expression(tree, tokens);  // NOTE: условие
 
     token = tokens->data[tokens->ptr];
-
     if (!(token->type == NODE_OPER && token->value.oper == NODE_QUEST))
     {
         return Syntax_Error(tree, tokens);                  
@@ -436,8 +466,15 @@ node_t* Try_Get_Variable(tree_t* tree, tokens_t* tokens)
 //  "такой же как" | "не такой же как""} Sum_Sub_Expression}*
 node_t* Try_Get_Comparison_Expression(tree_t* tree, tokens_t* tokens)
 {
-    node_t* node_1 = Try_Get_Sum_Sub_Expression(tree, tokens);          // NOTE: первое выражение 
+    if (tree == NULL || tokens == NULL || tokens->data == NULL) return NULL;
+    node_t* node_1 = Try_Get_Sum_Sub_Expression(tree, tokens);
+    if (node_1 == NULL) return NULL;
+
     node_t* token = tokens->data[tokens->ptr];
+    if (token == NULL)
+    {
+        return Syntax_Error(tree, tokens);
+    }
 
     if (token->type != NODE_OPER)
     {
@@ -457,25 +494,22 @@ node_t* Try_Get_Comparison_Expression(tree_t* tree, tokens_t* tokens)
         default:
             return node_1;
     }
+
     node_ops op = token->value.oper;
-    node_destroy(tree, &tokens->data[tokens->ptr]);     // NOTE: оператор
+    if (node_destroy(tree, &tokens->data[tokens->ptr]) == TREE_ERROR) return NULL;
     (tokens->ptr)++;
 
-    node_t* node_2 = Try_Get_Sum_Sub_Expression(tree, tokens);   // NOTE: второе выражение
+    node_t* node_2 = Try_Get_Sum_Sub_Expression(tree, tokens);
+    if (node_2 == NULL) return NULL;
+
     node_t* node = NULL;
-    node_create_oper(tree, &node, op);
+    if (node_create_oper(tree, &node, op) == TREE_ERROR)
+    {
+        tree->error |= TREE_NODE_CREATE_FAIL;
+        return NULL;
+    }
     node->left = node_1;
     node->right = node_2;
-
-    return node;
-}
-
-// Break ::= "Мама позвала"
-node_t* Try_Get_Break(tree_t* tree, tokens_t* tokens)
-{
-    node_t* node = tokens->data[tokens->ptr];
-    tokens->data[tokens->ptr] = NULL;
-    (tokens->ptr)++;
 
     return node;
 }
@@ -484,12 +518,30 @@ node_t* Try_Get_Break(tree_t* tree, tokens_t* tokens)
 // Return ::= "Выйти в лобби" Sum_Sub_Expression
 node_t* Try_Get_Return(tree_t* tree, tokens_t* tokens)
 {
+    if (tree == NULL || tokens == NULL || tokens->data == NULL) return NULL;
+
     node_t* par_node = tokens->data[tokens->ptr];
+    if (par_node == NULL) return NULL;
+
     tokens->data[tokens->ptr] = NULL;
     (tokens->ptr)++;
 
     node_t* token = tokens->data[tokens->ptr];
-    par_node->left = Try_Get_Sum_Sub_Expression(tree, tokens);
+    if (token == NULL)
+    {
+        return Syntax_Error(tree, tokens);
+    }
+
+    if (token->type == NODE_OPER && (token->value.oper == NODE_BUSH || token->value.oper == NODE_LEAVE ||
+        token->value.oper == NODE_END || token->value.oper == NODE_EOF))
+    {
+        par_node->left = NULL;
+    }
+    else
+    {
+        par_node->left = Try_Get_Sum_Sub_Expression(tree, tokens);
+        if (par_node->left == NULL) return NULL;
+    }
 
     return par_node;
 }
@@ -781,7 +833,6 @@ node_t* Syntax_Error(tree_t* tree, tokens_t* tokens)
     printf("Syntax error! Last token number: [%zu]\n", tokens->ptr);
     print_node_value_dot(stdout, tokens->data[tokens->ptr]);
     printf("\n");
-    abort();
 
     return NULL;
 }
