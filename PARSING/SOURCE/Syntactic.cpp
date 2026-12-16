@@ -11,6 +11,7 @@ tree_error_t General(tree_t* tree, tokens_t* tokens)
 
     while(!(token->type == NODE_OPER && token->value.oper == NODE_END))
     {
+
         if (token->type == NODE_OPER && token->value.oper == NODE_EOF)
         {
             Syntax_Error(tokens);
@@ -290,7 +291,7 @@ node_t* Try_Get_Function(tree_t* tree, tokens_t* tokens)
     return node;
 }
 
-void Syntax_Error(tokens_t* tokens)
+node_t* Syntax_Error(tokens_t* tokens)
 {
     printf("Syntax error! Last token number: %zu\n", tokens->ptr);
     print_node_value_dot(stdout, tokens->data[tokens->ptr]);
@@ -298,3 +299,4 @@ void Syntax_Error(tokens_t* tokens)
 
     exit(1);
 }
+

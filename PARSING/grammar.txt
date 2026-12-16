@@ -1,16 +1,21 @@
 ---------------------------- GRAMAR ----------------------------
 
-General                 ::=  Operation+ "Выйти из игры"                                                            ------- Lower Priority -------
-Operation               ::=  Condition | Cycle | Assignment 
+General                 ::=   {Definition_Function | Operation}+ "Выйти из бравла"                                                            ------- Lower Priority -------
+Definition_Function     ::=  "создать режим" ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" Variable*
+Function                ::=  ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" Variable* "куст" Operation* "куст"
+Operation               ::=  Condition | Cycle | Assignment | Break
 Condition               ::=  "Крысить" "?" Sum_Sub_Expression "?" { "куст" Operation* "куст" |
                                                                     "Тимимся" "куст" Operation* "куст"}
-Cycle                   ::=  "Играть снова" 
+Cycle                   ::=  "Играть снова" "?" Sum_Sub_Expression "?" {"зайти в катку" Operation* "ливнуть"}
+Break                   ::=  "Мама позвала"
 Assignment              ::=  Variable "купил пассивку" Sum_Sub_Expression
+Print_Func              ::=  "Задеанонить" {"игрока" | "игроков"}
 Sum_Sub_Expression      ::=  Mul_Div_Expression { ("+" | "-") Mul_Div_Expression }
 Mul_Div_Expression      ::=  Bracket_Expression { ("*" | "/") Bracket_Expression }
-Function                ::=  ("ln" | "sin" | "cos" | "tg" | "ctg" |"arcsin" | "arccos" | "arctg" |
+Math_Unary_Function     ::=  ("ln" | "sin" | "cos" | "tg" | "ctg" |"arcsin" | "arccos" | "arctg" |
                               "arcctg" | "exp" | "sh" | "ch" | "th") "(" Sum_Sub_Expression ")"
-Bracket_Expression      ::=  "(" Sum_Sub_Expression ")" | Number | Variable | Function
+Call_Function           ::=  ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" {Sum_Sub_Expression {"," Sum_Sub_Expression}*}*
+Bracket_Expression      ::=  "(" Sum_Sub_Expression ")" | Number | Variable | Function | "-" Bracket_Expression
 
 Variable                ::=  ["8-Бит", "Эмбер", "Анджело", "Эш", "Барли", "Беа", "Белль", "Берри", "Биби",
                                "Бо", "Бонни", "Брок", "Булл", "Бастер", "Базз", "Байрон", "Карл", "Чарли", 

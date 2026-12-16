@@ -54,6 +54,33 @@ void destroy_tokens(tree_t* tree, tokens_t *tokens)
     tokens->ptr = 0;
 }
 
+void skip_spaces_and_comments(char** pointer)
+{
+    skip_spaces(pointer);
+    while (strncmp(*pointer, "/анон/", strlen("/анон/")) == 0)
+    {
+        (*pointer) += strlen("/анон/");
+        while (strncmp(*pointer, "/анон/", strlen("/анон/")) != 0)
+        {
+            (*pointer)++;
+            if (**pointer == '\n')
+            {
+                lexical_error(*pointer);
+                return;
+            }
+        }
+        
+        if (**pointer == '\0')
+        {
+            lexical_error(*pointer);
+            return;
+        } 
+
+        (*pointer) += strlen("/анон/");
+        skip_spaces(pointer);
+    }
+}
+
 tree_error_t lex(tree_t* tree, tokens_t* tokens, char* buffer)
 {
     if (tree == NULL || tokens == NULL || buffer == NULL)
@@ -62,10 +89,15 @@ tree_error_t lex(tree_t* tree, tokens_t* tokens, char* buffer)
     }
 
     char* pointer = buffer;
-    skip_spaces(&pointer);
-
-    while(*pointer != '\0')
+    while (true)
     {
+        skip_spaces_and_comments(&pointer);
+
+        if (*pointer == '\0')
+        {
+            break;
+        }
+
         node_t* node = try_get_token(tree, &pointer);
 
         if (node == NULL)
@@ -74,18 +106,27 @@ tree_error_t lex(tree_t* tree, tokens_t* tokens, char* buffer)
             return TREE_ERROR;
         }
 
-        if (tokens_push(tree, tokens, node) == TREE_ERROR) return TREE_ERROR;
-        skip_spaces(&pointer);
+        if (tokens_push(tree, tokens, node) == TREE_ERROR)
+        {
+            return TREE_ERROR;
+        }
     }
 
     node_t* node_EOF = NULL;
-    if (node_create_oper(tree, &node_EOF, NODE_EOF) == TREE_ERROR) return TREE_ERROR;
-    if (tokens_push(tree, tokens, node_EOF) == TREE_ERROR) return TREE_ERROR;
+
+    if (node_create_oper(tree, &node_EOF, NODE_EOF) == TREE_ERROR) 
+    { 
+        return TREE_ERROR;
+    }
+    if (tokens_push(tree, tokens, node_EOF) == TREE_ERROR) 
+    {
+        return TREE_ERROR;
+    }
 
     return TREE_SUCCESS;
 }
 
-node_t* try_get_token(tree_t* tree, char** pointer)
+node_t* try_get_token(tree_t* tree, char** pointer)  // как обрабатывать унарный минус 
 {
     node_t* token = NULL;
 
@@ -119,7 +160,11 @@ node_t* try_get_token(tree_t* tree, char** pointer)
             node_create_oper(tree, &token, NODE_RBR);
             (*pointer)++;
             break;
-            
+        case ',':
+            node_create_oper(tree, &token, NODE_COMMA);
+            (*pointer)++;
+        break;
+
         default:
             token = try_get_long_oper(tree, pointer);
             break;
@@ -131,10 +176,64 @@ node_t* try_get_token(tree_t* tree, char** pointer)
 node_t* try_get_long_oper(tree_t* tree, char** pointer)
 {
     node_t* token = NULL;
+    node_t* (*get_long_oper_funcs[])(tree_t*, char**) = {get_oper_brawler, get_oper_keywords, get_oper_unary_funcs, get_vars, get_identifier, get_nums};
 
+    for (size_t i = 0; i < COUNT_GET_LONG_OPER_FUNCS; i++)
+    {
+        token = get_long_oper_funcs[i](tree, pointer);
+        if (token != NULL)
+        {
+            return token;
+        }
+    }
+
+    return token;
+}
+
+void lexical_error(char* pointer)
+{
+    printf("Lexical ERROR! String was not readen: %s\n", pointer);
+}
+
+void print_tokens(tokens_t* tokens)
+{
+    for (size_t i = 0; i < tokens->size; i++)
+    {
+        printf("[%zu]", i);
+        print_node_value_dot(stdout, tokens->data[i]);
+        printf("\n");
+    }
+}
+
+node_t* get_oper_brawler(tree_t* tree, char** pointer)
+{
+    node_t* node = NULL;
+
+    const char* brawler_forms[] = {"бойца", "бойцы", "боец", "бойцов"};
+    size_t count_forms = sizeof(brawler_forms) / sizeof(brawler_forms[0]);
+
+    for (size_t i = 0; i < count_forms; i++)
+    {
+        if (strncmp(*pointer, brawler_forms[i], strlen(brawler_forms[i])) == 0)
+        {
+            (*pointer) += strlen(brawler_forms[i]);
+            node_create_oper(tree, &node, NODE_BRAWLER);
+
+            return node;
+        }
+    }
+
+    return node;
+}
+
+node_t* get_oper_keywords(tree_t* tree, char** pointer)
+{
+    node_t* token =  NULL;
+    
     for (size_t i = 0; i < COUNT_KEYWORD_TOKENS; i++)
     {
         const char* long_oper = get_oper_string(keyword_tokens[i]);
+
         if (strncmp(*pointer, long_oper, strlen(long_oper)) == 0)
         {
             node_create_oper(tree, &token, keyword_tokens[i]);
@@ -142,6 +241,12 @@ node_t* try_get_long_oper(tree_t* tree, char** pointer)
             return token;
         }
     }
+    return token;
+}
+
+node_t* get_oper_unary_funcs(tree_t* tree, char** pointer)
+{
+    node_t* token = NULL;
 
     for (size_t i = 0; i < COUNT_UNARY_FUNCS; i++)
     {
@@ -152,9 +257,55 @@ node_t* try_get_long_oper(tree_t* tree, char** pointer)
             return token;
         }
     }
+    return token;
+}
 
-        size_t best_len = 0;
+bool is_identifier_char(char symbol)
+{
+    return (symbol >= 'a' && symbol <= 'z') ||
+           (symbol >= 'A' && symbol <= 'Z') ||
+           (symbol >= '0' && symbol <= '9') ||
+           symbol == '_' || (unsigned char) symbol >= 128;
+}
 
+node_t* get_identifier(tree_t* tree, char** pointer)
+{
+    if (!is_identifier_char(**pointer) || ('0' <= **pointer && **pointer <= '9'))
+    {
+        return NULL;
+    }
+
+    size_t len = 0;
+    while (is_identifier_char((*pointer)[len]))
+    {
+        len++;
+    }
+
+    if (len >= MAX_VAR_NAME_LEN)
+    {
+        return NULL;
+    }
+
+    char name[MAX_VAR_NAME_LEN] = {};
+
+    strncpy(name, *pointer, len);
+    (*pointer) += len;
+
+    node_t* node = NULL;
+
+    if (node_create_var(tree, &node, name) == TREE_ERROR)
+    {
+        return NULL;
+    }
+
+    return node;
+}
+
+node_t* get_vars(tree_t* tree, char** pointer)
+{
+    node_t* token = NULL;
+
+    size_t best_len = 0;
     for (size_t i = 0; i < COUNT_VARS; i++)
     {
         if (strncmp(*pointer, var_names[i], strlen(var_names[i])) == 0 && strlen(var_names[i]) > best_len)
@@ -180,11 +331,16 @@ node_t* try_get_long_oper(tree_t* tree, char** pointer)
         node_create_var(tree, &token, var);
         return token;
     }
+    return token;
+}
 
-    if ('0' <= **pointer && **pointer <= '9')
+node_t* get_nums(tree_t* tree, char** pointer)
+{
+    node_t* token = NULL;
+
+    if ('0' <= **pointer && **pointer <= '9') 
     {
         double val = 0;
-
         while ('0' <= **pointer && **pointer <= '9')
         {
             val = val * 10 + (**pointer - '0');
@@ -194,21 +350,5 @@ node_t* try_get_long_oper(tree_t* tree, char** pointer)
         node_create_num(tree, &token, val);
         return token;
     }
-
-    return NULL; 
-}
-
-void lexical_error(char* pointer)
-{
-    printf("Lexical ERROR! String was not readen: %s\n", pointer);
-}
-
-void print_tokens(tokens_t* tokens)
-{
-    for (size_t i = 0; i < tokens->size; i++)
-    {
-        printf("[%zu]", i);
-        print_node_value_dot(stdout, tokens->data[i]);
-        printf("\n");
-    }
+    return token;
 }

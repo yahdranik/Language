@@ -22,4 +22,4 @@ node_t* Try_Get_Assignment(tree_t* tree, tokens_t* tokens);
 node_t* Try_Get_Variable(tree_t* tree, tokens_t* tokens);
 node_t* Try_Get_Function(tree_t* tree, tokens_t* tokens);
 
-void Syntax_Error(tokens_t* tokens);
+node_t* Syntax_Error(tokens_t* tokens);

@@ -9,7 +9,7 @@
 #define DEBUG
 
 const size_t MAX_FILE_SIZE = 1024;
-const size_t COUNT_DIF_COMANDS = 27;
+const size_t COUNT_OPS = 36;
 const size_t COUNT_BINARY_OPERS = 6;
 
 typedef uint32_t error_flags_t;
@@ -17,9 +17,11 @@ typedef void* elem_t;
 
 enum node_type
 {
-    NODE_VAR,
-    NODE_NUM,
-    NODE_OPER
+    NODE_VAR            = 1,
+    NODE_NUM            = 2,
+    NODE_OPER           = 3,
+    NODE_SYNTAX_ERROR   = 4,
+    NODE_COMPILE_ERROR  = 5
 };
 
 enum node_ops
@@ -47,15 +49,24 @@ enum node_ops
     NODE_TH     = 18,
 
 // Операторы
-    NODE_COND   = 19,
-    NODE_ASSIGN = 20,
-    NODE_SEQ    = 21,
-    NODE_QUEST  = 22,
-    NODE_BUSH   = 23,
-    NODE_LBR    = 24,
-    NODE_RBR    = 25,
-    NODE_END    = 26,
-    NODE_EOF    = 27
+    NODE_COND     = 19,
+    NODE_ELSE     = 20,
+    NODE_ASSIGN   = 21,
+    NODE_SEQ      = 22,
+    NODE_QUEST    = 23,
+    NODE_BUSH     = 24,
+    NODE_LBR      = 25,
+    NODE_RBR      = 26,
+    NODE_END      = 27,
+    NODE_WHILE    = 28,
+    NODE_START    = 29,
+    NODE_LEAVE    = 30,
+    NODE_BREAK    = 31,
+    NODE_DEF_FUNC = 32,
+    NODE_COMMA    = 33,
+    NODE_BRAWLER  = 34,
+    NODE_PRINT    = 35,
+    NODE_EOF      = 36
 };
 
 struct node_t
@@ -115,7 +126,8 @@ enum syntax_tree_error_codes
 };
 
 static const char* const names_opers[] = {"+", "-", "/", "*", "^", "log", "ln", "sin", "cos", "tg",
-                                          "ctg", "arcsin", "arccos", "arctg", "arcctg", "exp", "sh", "ch", "th", "Крысить", "купил пассивку", ";",
-                                          "?", "куст", "(", ")", "Выйти из игры", "EOF"};
+                                          "ctg", "arcsin", "arccos", "arctg", "arcctg", "exp", "sh", "ch", "th", "Крысить", "Тимимся", "купил пассивку", ";",
+                                          "?", "куст", "(", ")", "Выйти из бравла", "Играть снова", "зайти в катку", "ливнуть", "Мама позвала", "создать режим", ",", 
+                                          "боец","Задеанонить", "EOF"};
 
 #endif

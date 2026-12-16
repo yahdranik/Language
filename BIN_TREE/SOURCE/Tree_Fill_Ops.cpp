@@ -16,7 +16,7 @@ tree_error_t create_node_from_string(tree_t* tree, node_t** node, const char* st
         return node_create_num(tree, node, num);
     }
 
-    for (size_t i = 0; i < COUNT_DIF_COMANDS; i++)
+    for (size_t i = 0; i < COUNT_OPS; i++)
     {
         if (strcmp(str, get_oper_string((node_ops) i)) == 0)
         {

@@ -26,12 +26,10 @@ int main()
         return -1;
     }
 
-    FILE* html = fopen(HTML_FILE, "w");
-    TREE_DUMP(html, &tree);
-    fclose(html);
-
+    TREE_DUMP(&tree);
     tree_destroy(&tree);
     
     fclose(file_tree);
     fclose(out_file_tree);
 }
+

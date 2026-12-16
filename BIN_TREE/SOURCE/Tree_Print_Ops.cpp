@@ -7,7 +7,7 @@ int counter_dumps = 0;
 
 const char* get_oper_string(node_ops oper)
 {
-    if (oper >= COUNT_DIF_COMANDS) return NULL;
+    if (oper >= COUNT_OPS) return NULL;
     return names_opers[oper];
 }
 
@@ -35,6 +35,8 @@ tree_error_t print_node_value(FILE* file, node_t* node)
     {
         return TREE_ERROR;
     }
+
+
 
     switch (node->type)
     {
