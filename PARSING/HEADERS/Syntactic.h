@@ -20,6 +20,14 @@ node_t* Try_Get_Operation(tree_t* tree, tokens_t* tokens);
 node_t* Try_Get_Condition(tree_t* tree, tokens_t* tokens);
 node_t* Try_Get_Assignment(tree_t* tree, tokens_t* tokens);
 node_t* Try_Get_Variable(tree_t* tree, tokens_t* tokens);
-node_t* Try_Get_Function(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Math_Unary_Function(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Degree_Expression(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Cycle(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Break(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Definition_Function(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Return(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Print(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Call_Function(tree_t* tree, tokens_t* tokens);
+node_t* Try_Get_Comparison_Expression(tree_t* tree, tokens_t* tokens);
 
-node_t* Syntax_Error(tokens_t* tokens);
+node_t* Syntax_Error(tree_t* tree, tokens_t* tokens);

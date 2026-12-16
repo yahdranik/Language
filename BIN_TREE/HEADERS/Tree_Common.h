@@ -9,7 +9,7 @@
 #define DEBUG
 
 const size_t MAX_FILE_SIZE = 1024;
-const size_t COUNT_OPS = 36;
+const size_t COUNT_OPS = 43;
 const size_t COUNT_BINARY_OPERS = 6;
 
 typedef uint32_t error_flags_t;
@@ -49,24 +49,31 @@ enum node_ops
     NODE_TH     = 18,
 
 // Операторы
-    NODE_COND     = 19,
-    NODE_ELSE     = 20,
-    NODE_ASSIGN   = 21,
-    NODE_SEQ      = 22,
-    NODE_QUEST    = 23,
-    NODE_BUSH     = 24,
-    NODE_LBR      = 25,
-    NODE_RBR      = 26,
-    NODE_END      = 27,
-    NODE_WHILE    = 28,
-    NODE_START    = 29,
-    NODE_LEAVE    = 30,
-    NODE_BREAK    = 31,
-    NODE_DEF_FUNC = 32,
-    NODE_COMMA    = 33,
-    NODE_BRAWLER  = 34,
-    NODE_PRINT    = 35,
-    NODE_EOF      = 36
+    NODE_COND      = 19,
+    NODE_ELSE      = 20,
+    NODE_ASSIGN    = 21,
+    NODE_SEQ       = 22,
+    NODE_QUEST     = 23,
+    NODE_BUSH      = 24,
+    NODE_LBR       = 25,
+    NODE_RBR       = 26,
+    NODE_END       = 27,
+    NODE_WHILE     = 28,
+    NODE_START     = 29,
+    NODE_LEAVE     = 30,
+    NODE_BREAK     = 31,
+    NODE_DEF_FUNC  = 32,
+    NODE_COMMA     = 33,
+    NODE_BRAWLER   = 34,
+    NODE_RET       = 35,
+    NODE_PRINT     = 36,
+    NODE_ABOVE     = 37,
+    NODE_BELOW     = 38,
+    NODE_E_ABOVE   = 39,
+    NODE_E_BELOW   = 40,
+    NODE_EQUAL     = 41,
+    NODE_NOT_EQUAL = 42,
+    NODE_EOF       = 43
 };
 
 struct node_t
@@ -88,10 +95,7 @@ struct node_t
 struct tree_t
 {
     node_t* root;
-
-    #ifdef DEBUG
     error_flags_t error;
-    #endif
 };
 
 enum tree_error_t
@@ -122,12 +126,14 @@ enum syntax_tree_error_codes
     TREE_INCORRECT_NODE_TYPE = 1<<12,
     TREE_INCORRECT_NODE      = 1<<13,
     FILE_TREE_SYNTAX_ERROR   = 1<<14,
-    TREE_INCORRECT_OPER      = 1<<15
+    TREE_INCORRECT_OPER      = 1<<15,
+    TREE_LEXICAL_ERROR       = 1<<17
 };
 
 static const char* const names_opers[] = {"+", "-", "/", "*", "^", "log", "ln", "sin", "cos", "tg",
                                           "ctg", "arcsin", "arccos", "arctg", "arcctg", "exp", "sh", "ch", "th", "Крысить", "Тимимся", "купил пассивку", ";",
                                           "?", "куст", "(", ")", "Выйти из бравла", "Играть снова", "зайти в катку", "ливнуть", "Мама позвала", "создать режим", ",", 
-                                          "боец","Задеанонить", "EOF"};
+                                          "боец", "Выйти в лобби вместе с","Задеанонить", "сильнее","слабее","почти сильнее", "почти слабее","такой же как", "не такой же как", 
+                                          "EOF"};
 
 #endif

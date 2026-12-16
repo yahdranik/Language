@@ -1,20 +1,22 @@
 ---------------------------- GRAMAR ----------------------------
 
 General                 ::=   {Definition_Function | Operation}+ "Выйти из бравла"                                                            ------- Lower Priority -------
-Definition_Function     ::=  "создать режим" ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" Variable*
-Function                ::=  ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" Variable* "куст" Operation* "куст"
-Operation               ::=  Condition | Cycle | Assignment | Break
-Condition               ::=  "Крысить" "?" Sum_Sub_Expression "?" { "куст" Operation* "куст" |
+Function                ::=  "создать режим" ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" Variable* "куст" Operation* "куст"
+Operation               ::=  Condition | Cycle | Break | Return | Print | Call_Function | Assignment
+Condition               ::=  "Крысить" "?" Comparison_Expression "?" { "куст" Operation* "куст" |
                                                                     "Тимимся" "куст" Operation* "куст"}
-Cycle                   ::=  "Играть снова" "?" Sum_Sub_Expression "?" {"зайти в катку" Operation* "ливнуть"}
+Cycle                   ::=  "Играть снова" "?" Comparison_Expression "?" {"зайти в катку" Operation* "ливнуть"}
+Comparison_Expression   ::=  Sum_Sub_Expression {{""сильнее" | "слабее" | "почти сильнее" | "почти слабее" | "такой же как" | "не такой же как""} Sum_Sub_Expression}*
 Break                   ::=  "Мама позвала"
+Return                  ::=  "Выйти в лобби" Sum_Sub_Expression
 Assignment              ::=  Variable "купил пассивку" Sum_Sub_Expression
-Print_Func              ::=  "Задеанонить" {"игрока" | "игроков"}
+Print_Func              ::=  "Задеанонить" "бойца" "(" Sum_Sub_Expression ")"
 Sum_Sub_Expression      ::=  Mul_Div_Expression { ("+" | "-") Mul_Div_Expression }
-Mul_Div_Expression      ::=  Bracket_Expression { ("*" | "/") Bracket_Expression }
+Mul_Div_Expression      ::=  Degree_Expression {('*' | '/') Degree_Expression}*
+Degree_Expression       ::=  Bracket_Expression {'^' Degree_Expression}
 Math_Unary_Function     ::=  ("ln" | "sin" | "cos" | "tg" | "ctg" |"arcsin" | "arccos" | "arctg" |
                               "arcctg" | "exp" | "sh" | "ch" | "th") "(" Sum_Sub_Expression ")"
-Call_Function           ::=  ["А"-"я"]["A"-"я" "_" "0"-"1"]* "бойцы" {Sum_Sub_Expression {"," Sum_Sub_Expression}*}*
+Call_Function           ::=  ["А"-"я"]["A"-"я" "_" "0"-"1"]* {"бойцы" | "боец"} "(" {Sum_Sub_Expression {"," Sum_Sub_Expression}*}* ")"
 Bracket_Expression      ::=  "(" Sum_Sub_Expression ")" | Number | Variable | Function | "-" Bracket_Expression
 
 Variable                ::=  ["8-Бит", "Эмбер", "Анджело", "Эш", "Барли", "Беа", "Белль", "Берри", "Биби",
@@ -28,5 +30,5 @@ Variable                ::=  ["8-Бит", "Эмбер", "Анджело", "Эш"
                                "Сэнди", "Шелли", "Спайк", "Спраут", "Сквик", "Тара", "Тик", "Венди", "Виллоу"] 
                                {["0" - "9"]}*
 
-Number                  ::=  ["0" - "9"]+                                                                         ------- Higher Priority -------
+Number                  ::=  ["0" - "9"]+                                                                                               ------- Higher Priority -------
 
