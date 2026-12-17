@@ -29,7 +29,9 @@ int main()
     lex(&tree, &tokens, buffer);
     print_tokens(&tokens);
 
-    General(&tree, &tokens);   // поправить с tree работу
+    scope_table_init(&tree.scope_table);
+
+    General(&tree, &tokens);
     destroy_tokens(&tree, &tokens);
     tree_destroy(&tree);
     free(buffer);

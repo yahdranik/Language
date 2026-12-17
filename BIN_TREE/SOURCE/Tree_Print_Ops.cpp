@@ -35,9 +35,6 @@ tree_error_t print_node_value(FILE* file, node_t* node)
     {
         return TREE_ERROR;
     }
-
-
-
     switch (node->type)
     {
         case NODE_NUM:

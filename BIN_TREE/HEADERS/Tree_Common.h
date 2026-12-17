@@ -6,6 +6,7 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include "../../PARSING/HEADERS/Semantic.h"
 #define DEBUG
 
 const size_t MAX_FILE_SIZE = 1024;
@@ -95,6 +96,7 @@ struct node_t
 struct tree_t
 {
     node_t* root;
+    scope_table_t scope_table;
     error_flags_t error;
 };
 
