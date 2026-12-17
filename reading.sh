@@ -8,4 +8,4 @@ g++ -D _DEBUG -ggdb3 -std=c++17 -Wall -Wextra -Weffc++ -Waggressive-loop-optimiz
 -Wno-old-style-cast -Wno-varargs -Wstack-protector -fcheck-new -fsized-deallocation -fstack-protector -fstrict-overflow \
 -flto-odr-type-merging -fno-omit-frame-pointer -pie -fPIE -Werror=vla \
 -fsanitize=address,alignment,bool,bounds,enum,float-cast-overflow,float-divide-by-zero,integer-divide-by-zero,leak,nonnull-attribute,null,object-size,return,returns-nonnull-attribute,shift,signed-integer-overflow,undefined,unreachable,vla-bound,vptr \
-./PARSING/SOURCE/Lexical.cpp PARSING/SOURCE/Semantic.cpp PARSING/SOURCE/Syntactic.cpp STACK/stack_func.cpp PARSING/SOURCE/main_pars.cpp BIN_TREE/SOURCE/Tree_Fill_Ops.cpp BIN_TREE/SOURCE/Tree_Init_Ops.cpp BIN_TREE/SOURCE/Tree_Print_Ops.cpp -o reading_mimimi
+./PARSING/SOURCE/Lexical.cpp BACKEND/backend.cpp PARSING/SOURCE/Semantic.cpp PARSING/SOURCE/Syntactic.cpp STACK/stack_func.cpp main_compile.cpp BIN_TREE/SOURCE/Tree_Fill_Ops.cpp BIN_TREE/SOURCE/Tree_Init_Ops.cpp BIN_TREE/SOURCE/Tree_Print_Ops.cpp -o reading_mimimi

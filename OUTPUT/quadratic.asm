@@ -1,0 +1,6 @@
+	PUSH 1
+	POP [0]
+	PUSH 5
+	POP [1]
+	PUSH 6
+	POP [2]
