@@ -120,7 +120,9 @@ enum runtime_tree_error_codes
     TREE_FILE_READ_FAILING   = 1<<9,
     TREE_NODE_CREATE_FAIL    = 1<<10,
     TREE_PRINT_LATEX_FAIL    = 1<<11,
-    TREE_COMPILE_LATEX_FAIL  = 1<<16
+    TREE_COMPILE_LATEX_FAIL  = 1<<16,
+    TREE_NODE_NOT_CREATE     = 1<<18,
+    TREE_SIMPLIFY_FAIL       = 1<<19
 };
 
 enum syntax_tree_error_codes
