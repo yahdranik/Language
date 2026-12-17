@@ -122,8 +122,12 @@ tree_error_t assemb_node(backend_t* backend, node_t* node)
 
                 case NODE_END:
                     return assemb_end(backend, node);
+                
+                case NODE_RET:
+                    return assemb_ret(backend, node);
 
                 default:
+                    printf("Unknown operator: %d\n", node->value.oper);
                     return TREE_ERROR;
             }
 
@@ -146,7 +150,7 @@ tree_error_t assemb_var(backend_t* backend, node_t* node)
         return TREE_ERROR;
     }
 
-    fprintf(backend->out_file, "\tPUSH [%zu]\n", variable->ram_address);
+    fprintf(backend->out_file, "\tPUSH [%zu]                    ; %s\n", variable->ram_address, variable->name);
 
     return TREE_SUCCESS;
 }
@@ -219,6 +223,8 @@ tree_error_t assemb_deg(backend_t* backend, node_t* node)  // NOTE: очень �
 
 tree_error_t assemb_seq(backend_t* backend, node_t* node)
 {
+    //printf("SEQ: left = %p, right = %p\n", node->left, node->right);
+
     if (node->left != NULL && assemb_node(backend, node->left) == TREE_ERROR)
     {
         return TREE_ERROR;
@@ -251,7 +257,7 @@ tree_error_t assemb_assign(backend_t* backend, node_t* node)
         return TREE_ERROR;
     }
 
-    fprintf(backend->out_file, "\tPOP [%zu]\n", variable->ram_address);
+    fprintf(backend->out_file, "\tPOP [%zu]                 ; %s\n", variable->ram_address, variable->name);
 
     return TREE_SUCCESS;
 }
@@ -306,8 +312,8 @@ tree_error_t assemb_cond(backend_t* backend, node_t* node)
             return TREE_ERROR;
     }
 
-    fprintf(backend->out_file, "\tJUMP label_%zu\n", end_label);
-    fprintf(backend->out_file, "label_%zu:\n", if_label);
+    fprintf(backend->out_file, "\n\tJUMP label_%zu\n", end_label);
+    fprintf(backend->out_file, "\nlabel_%zu:\n", if_label);
 
     scope_id_t condition_scope = get_next_condition_scope(backend);
     if (condition_scope == SEMANTIC_POISON_ID)
@@ -332,7 +338,23 @@ tree_error_t assemb_cond(backend_t* backend, node_t* node)
     {
         return TREE_ERROR;
     }
-    fprintf(backend->out_file, "label_%zu:\n", end_label);
+    fprintf(backend->out_file, "\nlabel_%zu:\n", end_label);
+
+    return TREE_SUCCESS;
+}
+
+tree_error_t assemb_ret(backend_t* backend, node_t* node)
+{
+    if (node->left == NULL)
+    {
+        return TREE_ERROR;
+    }
+    if (assemb_node(backend, node->left) == TREE_ERROR)
+    {
+        return TREE_ERROR;
+    }
+
+    fprintf(backend->out_file, "\tRET\n");
 
     return TREE_SUCCESS;
 }

@@ -44,6 +44,7 @@ int main()
 
         return -1;
     }
+    scope_table_destroy(&tree.scope_table);
     tree_destroy(&tree);
     free(buffer);
 

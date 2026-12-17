@@ -1,653 +1,575 @@
 Dump was summoned in
       file: == PARSING/SOURCE/Syntactic.cpp ==
       function: == General ==
-      line: == 74 ==
+      line: == 87 ==
 
 Current parametres:
 ====== struct TREE_T ======
-       tree: [0x75f1e02f0090]
-       root: [0x7631e15e27d0]
+       tree: [0x7412b7cf0090]
+       root: [0x7452b8fe2250]
 
 
 ===== DATA =====
-node [ 0x7631e15e27d0 ]
+node [ 0x7452b8fe2250 ]
 value: ;
-left node [ 0x7631e15e2710 ]
-right node [ 0x7631e15e1f90 ]
+left node [ 0x7452b8fe2210 ]
+right node [ 0x7452b8fe1d90 ]
 
 
-node [ 0x7631e15e2710 ]
+node [ 0x7452b8fe2210 ]
 value: ;
-left node [ 0x7631e15e2290 ]
-right node [ 0x7631e15e02d0 ]
+left node [ 0x7452b8fe2150 ]
+right node [ 0x7452b8fe19d0 ]
 
 
-node [ 0x7631e15e2290 ]
+node [ 0x7452b8fe2150 ]
 value: ;
-left node [ 0x7631e15e2250 ]
-right node [ 0x7631e15e0250 ]
+left node [ 0x7452b8fe2050 ]
+right node [ 0x7452b8fe1410 ]
 
 
-node [ 0x7631e15e2250 ]
+node [ 0x7452b8fe2050 ]
 value: ;
-left node [ 0x7631e15e00d0 ]
-right node [ 0x7631e15e0190 ]
+left node [ 0x7452b8fe1e90 ]
+right node [ 0x7452b8fe0590 ]
 
 
-node [ 0x7631e15e00d0 ]
+node [ 0x7452b8fe1e90 ]
+value: ;
+left node [ 0x7452b8fe1e50 ]
+right node [ 0x7452b8fe0310 ]
+
+
+node [ 0x7452b8fe1e50 ]
+value: ;
+left node [ 0x7452b8fe1e10 ]
+right node [ 0x7452b8fe0250 ]
+
+
+node [ 0x7452b8fe1e10 ]
+value: ;
+left node [ 0x7452b8fe00d0 ]
+right node [ 0x7452b8fe0190 ]
+
+
+node [ 0x7452b8fe00d0 ]
 value: купил пассивку
-left node [ 0x7631e15e0090 ]
-right node [ 0x7631e15e0110 ]
+left node [ 0x7452b8fe0090 ]
+right node [ 0x7452b8fe0110 ]
 
 
-node [ 0x7631e15e0090 ]
+node [ 0x7452b8fe0090 ]
 value: Эдгар
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0110 ]
+node [ 0x7452b8fe0110 ]
 value: 1
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0190 ]
+node [ 0x7452b8fe0190 ]
 value: купил пассивку
-left node [ 0x7631e15e0150 ]
-right node [ 0x7631e15e01d0 ]
+left node [ 0x7452b8fe0150 ]
+right node [ 0x7452b8fe01d0 ]
 
 
-node [ 0x7631e15e0150 ]
+node [ 0x7452b8fe0150 ]
 value: Булл
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e01d0 ]
+node [ 0x7452b8fe01d0 ]
 value: 5
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0250 ]
+node [ 0x7452b8fe0250 ]
 value: купил пассивку
-left node [ 0x7631e15e0210 ]
-right node [ 0x7631e15e0290 ]
+left node [ 0x7452b8fe0210 ]
+right node [ 0x7452b8fe0290 ]
 
 
-node [ 0x7631e15e0210 ]
+node [ 0x7452b8fe0210 ]
 value: Шелли
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0290 ]
+node [ 0x7452b8fe0290 ]
 value: 6
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e02d0 ]
-value: создать режим
-left node [ 0x7631e15e0310 ]
-right node [ 0x7631e15e26d0 ]
-
-
-node [ 0x7631e15e0310 ]
-value: РешитьУравнение
-left node [ (nil) ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e26d0 ]
-value: ;
-left node [ 0x7631e15e2310 ]
-right node [ 0x7631e15e2690 ]
-
-
-node [ 0x7631e15e2310 ]
-value: ;
-left node [ 0x7631e15e22d0 ]
-right node [ 0x7631e15e0410 ]
-
-
-node [ 0x7631e15e22d0 ]
-value: ;
-left node [ 0x7631e15e0390 ]
-right node [ 0x7631e15e03d0 ]
-
-
-node [ 0x7631e15e0390 ]
-value: Эдгар
-left node [ (nil) ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e03d0 ]
-value: Булл
-left node [ (nil) ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e0410 ]
-value: Шелли
-left node [ (nil) ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e2690 ]
-value: ;
-left node [ 0x7631e15e25d0 ]
-right node [ 0x7631e15e1b90 ]
-
-
-node [ 0x7631e15e25d0 ]
-value: ;
-left node [ 0x7631e15e24d0 ]
-right node [ 0x7631e15e15d0 ]
-
-
-node [ 0x7631e15e24d0 ]
-value: ;
-left node [ 0x7631e15e04d0 ]
-right node [ 0x7631e15e0750 ]
-
-
-node [ 0x7631e15e04d0 ]
+node [ 0x7452b8fe0310 ]
 value: купил пассивку
-left node [ 0x7631e15e0490 ]
-right node [ 0x7631e15e05d0 ]
+left node [ 0x7452b8fe02d0 ]
+right node [ 0x7452b8fe0410 ]
 
 
-node [ 0x7631e15e0490 ]
+node [ 0x7452b8fe02d0 ]
 value: Дэррил
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e05d0 ]
+node [ 0x7452b8fe0410 ]
 value: -
-left node [ 0x7631e15e0550 ]
-right node [ 0x7631e15e06d0 ]
+left node [ 0x7452b8fe0390 ]
+right node [ 0x7452b8fe0510 ]
 
 
-node [ 0x7631e15e0550 ]
+node [ 0x7452b8fe0390 ]
 value: *
-left node [ 0x7631e15e0510 ]
-right node [ 0x7631e15e0590 ]
+left node [ 0x7452b8fe0350 ]
+right node [ 0x7452b8fe03d0 ]
 
 
-node [ 0x7631e15e0510 ]
+node [ 0x7452b8fe0350 ]
 value: Булл
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0590 ]
+node [ 0x7452b8fe03d0 ]
 value: Булл
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e06d0 ]
+node [ 0x7452b8fe0510 ]
 value: *
-left node [ 0x7631e15e0650 ]
-right node [ 0x7631e15e0710 ]
+left node [ 0x7452b8fe0490 ]
+right node [ 0x7452b8fe0550 ]
 
 
-node [ 0x7631e15e0650 ]
+node [ 0x7452b8fe0490 ]
 value: *
-left node [ 0x7631e15e0610 ]
-right node [ 0x7631e15e0690 ]
+left node [ 0x7452b8fe0450 ]
+right node [ 0x7452b8fe04d0 ]
 
 
-node [ 0x7631e15e0610 ]
+node [ 0x7452b8fe0450 ]
 value: 4
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0690 ]
+node [ 0x7452b8fe04d0 ]
 value: Эдгар
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0710 ]
+node [ 0x7452b8fe0550 ]
 value: Шелли
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0750 ]
+node [ 0x7452b8fe0590 ]
 value: Крысить
-left node [ 0x7631e15e2350 ]
-right node [ 0x7631e15e2490 ]
+left node [ 0x7452b8fe1ed0 ]
+right node [ 0x7452b8fe2010 ]
 
 
-node [ 0x7631e15e2350 ]
+node [ 0x7452b8fe1ed0 ]
 value: сильнее
-left node [ 0x7631e15e07d0 ]
-right node [ 0x7631e15e0850 ]
+left node [ 0x7452b8fe0610 ]
+right node [ 0x7452b8fe0690 ]
 
 
-node [ 0x7631e15e07d0 ]
+node [ 0x7452b8fe0610 ]
 value: Дэррил
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0850 ]
+node [ 0x7452b8fe0690 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e2490 ]
+node [ 0x7452b8fe2010 ]
 value: ;
-left node [ 0x7631e15e2450 ]
-right node [ 0x7631e15e1450 ]
+left node [ 0x7452b8fe1fd0 ]
+right node [ 0x7452b8fe1290 ]
 
 
-node [ 0x7631e15e2450 ]
+node [ 0x7452b8fe1fd0 ]
 value: ;
-left node [ 0x7631e15e2410 ]
-right node [ 0x7631e15e1310 ]
+left node [ 0x7452b8fe1f90 ]
+right node [ 0x7452b8fe1150 ]
 
 
-node [ 0x7631e15e2410 ]
+node [ 0x7452b8fe1f90 ]
 value: ;
-left node [ 0x7631e15e0950 ]
-right node [ 0x7631e15e0e50 ]
+left node [ 0x7452b8fe0790 ]
+right node [ 0x7452b8fe0c90 ]
 
 
-node [ 0x7631e15e0950 ]
+node [ 0x7452b8fe0790 ]
 value: купил пассивку
-left node [ 0x7631e15e0910 ]
-right node [ 0x7631e15e0c90 ]
+left node [ 0x7452b8fe0750 ]
+right node [ 0x7452b8fe0ad0 ]
 
 
-node [ 0x7631e15e0910 ]
+node [ 0x7452b8fe0750 ]
 value: Бонни
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0c90 ]
+node [ 0x7452b8fe0ad0 ]
 value: /
-left node [ 0x7631e15e0a50 ]
-right node [ 0x7631e15e0d50 ]
+left node [ 0x7452b8fe0890 ]
+right node [ 0x7452b8fe0b90 ]
 
 
-node [ 0x7631e15e0a50 ]
+node [ 0x7452b8fe0890 ]
 value: +
-left node [ 0x7631e15e09d0 ]
-right node [ 0x7631e15e0ad0 ]
+left node [ 0x7452b8fe0810 ]
+right node [ 0x7452b8fe0910 ]
 
 
-node [ 0x7631e15e09d0 ]
+node [ 0x7452b8fe0810 ]
 value: -
-left node [ 0x7631e15e2390 ]
-right node [ 0x7631e15e0a10 ]
+left node [ 0x7452b8fe1f10 ]
+right node [ 0x7452b8fe0850 ]
 
 
-node [ 0x7631e15e2390 ]
+node [ 0x7452b8fe1f10 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0a10 ]
+node [ 0x7452b8fe0850 ]
 value: Булл
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0ad0 ]
+node [ 0x7452b8fe0910 ]
 value: ^
-left node [ 0x7631e15e0a90 ]
-right node [ 0x7631e15e0b90 ]
+left node [ 0x7452b8fe08d0 ]
+right node [ 0x7452b8fe09d0 ]
 
 
-node [ 0x7631e15e0a90 ]
+node [ 0x7452b8fe08d0 ]
 value: Дэррил
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0b90 ]
+node [ 0x7452b8fe09d0 ]
 value: /
-left node [ 0x7631e15e0b50 ]
-right node [ 0x7631e15e0bd0 ]
+left node [ 0x7452b8fe0990 ]
+right node [ 0x7452b8fe0a10 ]
 
 
-node [ 0x7631e15e0b50 ]
+node [ 0x7452b8fe0990 ]
 value: 1
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0bd0 ]
+node [ 0x7452b8fe0a10 ]
 value: 2
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0d50 ]
+node [ 0x7452b8fe0b90 ]
 value: *
-left node [ 0x7631e15e0d10 ]
-right node [ 0x7631e15e0d90 ]
+left node [ 0x7452b8fe0b50 ]
+right node [ 0x7452b8fe0bd0 ]
 
 
-node [ 0x7631e15e0d10 ]
+node [ 0x7452b8fe0b50 ]
 value: 2
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0d90 ]
+node [ 0x7452b8fe0bd0 ]
 value: Эдгар
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0e50 ]
+node [ 0x7452b8fe0c90 ]
 value: купил пассивку
-left node [ 0x7631e15e0e10 ]
-right node [ 0x7631e15e1190 ]
+left node [ 0x7452b8fe0c50 ]
+right node [ 0x7452b8fe0fd0 ]
 
 
-node [ 0x7631e15e0e10 ]
+node [ 0x7452b8fe0c50 ]
 value: Бо
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1190 ]
+node [ 0x7452b8fe0fd0 ]
 value: /
-left node [ 0x7631e15e0f50 ]
-right node [ 0x7631e15e1250 ]
+left node [ 0x7452b8fe0d90 ]
+right node [ 0x7452b8fe1090 ]
 
 
-node [ 0x7631e15e0f50 ]
+node [ 0x7452b8fe0d90 ]
 value: -
-left node [ 0x7631e15e0ed0 ]
-right node [ 0x7631e15e0fd0 ]
+left node [ 0x7452b8fe0d10 ]
+right node [ 0x7452b8fe0e10 ]
 
 
-node [ 0x7631e15e0ed0 ]
+node [ 0x7452b8fe0d10 ]
 value: -
-left node [ 0x7631e15e23d0 ]
-right node [ 0x7631e15e0f10 ]
+left node [ 0x7452b8fe1f50 ]
+right node [ 0x7452b8fe0d50 ]
 
 
-node [ 0x7631e15e23d0 ]
+node [ 0x7452b8fe1f50 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0f10 ]
+node [ 0x7452b8fe0d50 ]
 value: Булл
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e0fd0 ]
+node [ 0x7452b8fe0e10 ]
 value: ^
-left node [ 0x7631e15e0f90 ]
-right node [ 0x7631e15e1090 ]
+left node [ 0x7452b8fe0dd0 ]
+right node [ 0x7452b8fe0ed0 ]
 
 
-node [ 0x7631e15e0f90 ]
+node [ 0x7452b8fe0dd0 ]
 value: Дэррил
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1090 ]
+node [ 0x7452b8fe0ed0 ]
 value: /
-left node [ 0x7631e15e1050 ]
-right node [ 0x7631e15e10d0 ]
+left node [ 0x7452b8fe0e90 ]
+right node [ 0x7452b8fe0f10 ]
 
 
-node [ 0x7631e15e1050 ]
+node [ 0x7452b8fe0e90 ]
 value: 1
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e10d0 ]
+node [ 0x7452b8fe0f10 ]
 value: 2
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1250 ]
+node [ 0x7452b8fe1090 ]
 value: *
-left node [ 0x7631e15e1210 ]
-right node [ 0x7631e15e1290 ]
+left node [ 0x7452b8fe1050 ]
+right node [ 0x7452b8fe10d0 ]
 
 
-node [ 0x7631e15e1210 ]
+node [ 0x7452b8fe1050 ]
 value: 2
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1290 ]
+node [ 0x7452b8fe10d0 ]
 value: Эдгар
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1310 ]
+node [ 0x7452b8fe1150 ]
 value: Задеанонить
-left node [ 0x7631e15e13d0 ]
+left node [ 0x7452b8fe1210 ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e13d0 ]
+node [ 0x7452b8fe1210 ]
 value: Бонни
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1450 ]
+node [ 0x7452b8fe1290 ]
 value: Задеанонить
-left node [ 0x7631e15e1510 ]
+left node [ 0x7452b8fe1350 ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1510 ]
+node [ 0x7452b8fe1350 ]
 value: Бо
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e15d0 ]
+node [ 0x7452b8fe1410 ]
 value: Крысить
-left node [ 0x7631e15e2510 ]
-right node [ 0x7631e15e2590 ]
+left node [ 0x7452b8fe2090 ]
+right node [ 0x7452b8fe2110 ]
 
 
-node [ 0x7631e15e2510 ]
+node [ 0x7452b8fe2090 ]
 value: такой же как
-left node [ 0x7631e15e1650 ]
-right node [ 0x7631e15e16d0 ]
+left node [ 0x7452b8fe1490 ]
+right node [ 0x7452b8fe1510 ]
 
 
-node [ 0x7631e15e1650 ]
+node [ 0x7452b8fe1490 ]
 value: Дэррил
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e16d0 ]
+node [ 0x7452b8fe1510 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e2590 ]
+node [ 0x7452b8fe2110 ]
 value: ;
-left node [ 0x7631e15e17d0 ]
-right node [ 0x7631e15e1a10 ]
+left node [ 0x7452b8fe1610 ]
+right node [ 0x7452b8fe1850 ]
 
 
-node [ 0x7631e15e17d0 ]
+node [ 0x7452b8fe1610 ]
 value: купил пассивку
-left node [ 0x7631e15e1790 ]
-right node [ 0x7631e15e1890 ]
+left node [ 0x7452b8fe15d0 ]
+right node [ 0x7452b8fe16d0 ]
 
 
-node [ 0x7631e15e1790 ]
+node [ 0x7452b8fe15d0 ]
 value: Бонни
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1890 ]
+node [ 0x7452b8fe16d0 ]
 value: /
-left node [ 0x7631e15e1810 ]
-right node [ 0x7631e15e1950 ]
+left node [ 0x7452b8fe1650 ]
+right node [ 0x7452b8fe1790 ]
 
 
-node [ 0x7631e15e1810 ]
+node [ 0x7452b8fe1650 ]
 value: -
-left node [ 0x7631e15e2550 ]
-right node [ 0x7631e15e1850 ]
+left node [ 0x7452b8fe20d0 ]
+right node [ 0x7452b8fe1690 ]
 
 
-node [ 0x7631e15e2550 ]
+node [ 0x7452b8fe20d0 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1850 ]
+node [ 0x7452b8fe1690 ]
 value: Булл
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1950 ]
+node [ 0x7452b8fe1790 ]
 value: *
-left node [ 0x7631e15e1910 ]
-right node [ 0x7631e15e1990 ]
+left node [ 0x7452b8fe1750 ]
+right node [ 0x7452b8fe17d0 ]
 
 
-node [ 0x7631e15e1910 ]
+node [ 0x7452b8fe1750 ]
 value: 2
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1990 ]
+node [ 0x7452b8fe17d0 ]
 value: Эдгар
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1a10 ]
+node [ 0x7452b8fe1850 ]
 value: Задеанонить
-left node [ 0x7631e15e1ad0 ]
+left node [ 0x7452b8fe1910 ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1ad0 ]
+node [ 0x7452b8fe1910 ]
 value: Бонни
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1b90 ]
+node [ 0x7452b8fe19d0 ]
 value: Крысить
-left node [ 0x7631e15e2610 ]
-right node [ 0x7631e15e2650 ]
+left node [ 0x7452b8fe2190 ]
+right node [ 0x7452b8fe21d0 ]
 
 
-node [ 0x7631e15e2610 ]
+node [ 0x7452b8fe2190 ]
 value: слабее
-left node [ 0x7631e15e1c10 ]
-right node [ 0x7631e15e1c90 ]
+left node [ 0x7452b8fe1a50 ]
+right node [ 0x7452b8fe1ad0 ]
 
 
-node [ 0x7631e15e1c10 ]
+node [ 0x7452b8fe1a50 ]
 value: Дэррил
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1c90 ]
+node [ 0x7452b8fe1ad0 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e2650 ]
+node [ 0x7452b8fe21d0 ]
 value: ;
-left node [ 0x7631e15e1d50 ]
-right node [ 0x7631e15e1e90 ]
+left node [ 0x7452b8fe1b90 ]
+right node [ 0x7452b8fe1cd0 ]
 
 
-node [ 0x7631e15e1d50 ]
+node [ 0x7452b8fe1b90 ]
 value: Задеанонить
-left node [ 0x7631e15e1e10 ]
+left node [ 0x7452b8fe1c50 ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1e10 ]
+node [ 0x7452b8fe1c50 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1e90 ]
+node [ 0x7452b8fe1cd0 ]
 value: Выйти в лобби вместе с
-left node [ 0x7631e15e1ed0 ]
+left node [ 0x7452b8fe1d10 ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1ed0 ]
+node [ 0x7452b8fe1d10 ]
 value: 0
 left node [ (nil) ]
 right node [ (nil) ]
 
 
-node [ 0x7631e15e1f90 ]
-value: РешитьУравнение
-left node [ 0x7631e15e2790 ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e2790 ]
-value: ;
-left node [ 0x7631e15e2750 ]
-right node [ 0x7631e15e2150 ]
-
-
-node [ 0x7631e15e2750 ]
-value: ;
-left node [ 0x7631e15e2050 ]
-right node [ 0x7631e15e20d0 ]
-
-
-node [ 0x7631e15e2050 ]
-value: Эдгар
-left node [ (nil) ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e20d0 ]
-value: Булл
-left node [ (nil) ]
-right node [ (nil) ]
-
-
-node [ 0x7631e15e2150 ]
-value: Шелли
+node [ 0x7452b8fe1d90 ]
+value: Выйти из бравла
 left node [ (nil) ]
 right node [ (nil) ]
 

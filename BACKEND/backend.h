@@ -29,6 +29,7 @@ tree_error_t assemb_assign(backend_t* backend, node_t* node);
 tree_error_t assemb_cond(backend_t* backend, node_t* node);
 tree_error_t assemb_print(backend_t* backend, node_t* node);
 tree_error_t assemb_end(backend_t* backend, node_t* node);
+tree_error_t assemb_ret(backend_t* backend, node_t* node);
 variable_t* get_variable(backend_t* backend, const char* name);
 scope_id_t get_next_condition_scope(backend_t* backend);
 

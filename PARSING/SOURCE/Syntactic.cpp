@@ -66,12 +66,26 @@ tree_error_t General(tree_t* tree, tokens_t* tokens)
 
         token = tokens->data[tokens->ptr];
     }
-    if (node_destroy(tree, &tokens->data[tokens->ptr]) == TREE_ERROR) return TREE_ERROR;
+    if (token == NULL) return TREE_ERROR;
 
-    (tokens->ptr)++;
-    tree->root = node;
+    node_t* end_node = tokens->data[tokens->ptr];
+    tokens->data[tokens->ptr] = NULL;
+    tokens->ptr++;
+
+    node_t* seq = NULL;
+    if (node_create_oper(tree, &seq, NODE_SEQ) == TREE_ERROR)
+    {
+        tree->error |= TREE_NODE_CREATE_FAIL;
+        node_destroy(tree, &end_node);
+        return TREE_ERROR;
+    }
+
+    seq->left = node;
+    seq->right = end_node;
+    tree->root = seq;
 
     TREE_DUMP(tree);
+
     return TREE_SUCCESS;
 }
 
