@@ -180,7 +180,7 @@ node_t* Try_Get_Definition_Function(tree_t* tree, tokens_t* tokens)
         token = tokens->data[tokens->ptr];
     }
 
-    node_destroy(tree, &tokens->data[tokens->ptr]);         // NOTE: куст
+    node_destroy(tree, &tokens->data[tokens->ptr]);
     (tokens->ptr)++;
 
     node_t* node_3 = NULL;
@@ -210,7 +210,7 @@ node_t* Try_Get_Definition_Function(tree_t* tree, tokens_t* tokens)
 
         token = tokens->data[tokens->ptr];
     }
-    node_destroy(tree, &tokens->data[tokens->ptr]);             // NOTE: куст
+    node_destroy(tree, &tokens->data[tokens->ptr]); 
     (tokens->ptr)++;
 
     node_t* params_and_body = NULL;

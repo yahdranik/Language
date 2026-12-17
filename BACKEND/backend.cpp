@@ -69,6 +69,7 @@ tree_error_t assembler_tree(tree_t* tree, const char* file_name)
         return TREE_ERROR;
     }
 
+    fprintf(out_file, "; Auto generate code\n\n");
     tree_error_t res = assemb_node(&backend, tree->root);
     fclose(out_file);
 
@@ -150,7 +151,7 @@ tree_error_t assemb_var(backend_t* backend, node_t* node)
         return TREE_ERROR;
     }
 
-    fprintf(backend->out_file, "\tPUSH [%zu]                    ; %s\n", variable->ram_address, variable->name);
+    fprintf(backend->out_file, "\tPUSH [%zu]\t\t\t\t\t; %s\n", variable->ram_address, variable->name);
 
     return TREE_SUCCESS;
 }
@@ -257,7 +258,7 @@ tree_error_t assemb_assign(backend_t* backend, node_t* node)
         return TREE_ERROR;
     }
 
-    fprintf(backend->out_file, "\tPOP [%zu]                 ; %s\n", variable->ram_address, variable->name);
+    fprintf(backend->out_file, "\tPOP [%zu]\t\t\t\t\t; %s\n", variable->ram_address, variable->name);
 
     return TREE_SUCCESS;
 }

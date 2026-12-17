@@ -9,96 +9,96 @@ ranksep=1.;
 node [fontsize=12, shape=box, style="filled, rounded", color="#4a3056", fontname="DejaVu Sans"];
 edge [labelfloat=false];
 
-n0x7452b8fe2250 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2250</td>
+n0x7976fcfe2250 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2250</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe2210</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1d90</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe2210</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1d90</td>
 </tr>
 </table>>];
-n0x7452b8fe2210 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2210</td>
+n0x7976fcfe2210 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2210</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe2150</td>
-  <td><b>RIGHT:</b> 0x7452b8fe19d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe2150</td>
+  <td><b>RIGHT:</b> 0x7976fcfe19d0</td>
 </tr>
 </table>>];
-n0x7452b8fe2150 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2150</td>
+n0x7976fcfe2150 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2150</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe2050</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1410</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe2050</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1410</td>
 </tr>
 </table>>];
-n0x7452b8fe2050 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2050</td>
+n0x7976fcfe2050 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2050</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1e90</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0590</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1e90</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0590</td>
 </tr>
 </table>>];
-n0x7452b8fe1e90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1e90</td>
+n0x7976fcfe1e90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1e90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1e50</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0310</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1e50</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0310</td>
 </tr>
 </table>>];
-n0x7452b8fe1e50 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1e50</td>
+n0x7976fcfe1e50 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1e50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1e10</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0250</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1e10</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0250</td>
 </tr>
 </table>>];
-n0x7452b8fe1e10 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1e10</td>
+n0x7976fcfe1e10 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1e10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe00d0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0190</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe00d0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0190</td>
 </tr>
 </table>>];
-n0x7452b8fe00d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe00d0</td>
+n0x7976fcfe00d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe00d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0090</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0110</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0090</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0110</td>
 </tr>
 </table>>];
-n0x7452b8fe0090 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0090</td>
+n0x7976fcfe0090 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0090</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -108,8 +108,8 @@ n0x7452b8fe0090 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0110 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0110</td>
+n0x7976fcfe0110 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0110</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -119,21 +119,21 @@ n0x7452b8fe0110 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe00d0 -> n0x7452b8fe0090;
-n0x7452b8fe00d0 -> n0x7452b8fe0110;
-n0x7452b8fe0190 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0190</td>
+n0x7976fcfe00d0 -> n0x7976fcfe0090;
+n0x7976fcfe00d0 -> n0x7976fcfe0110;
+n0x7976fcfe0190 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0190</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0150</td>
-  <td><b>RIGHT:</b> 0x7452b8fe01d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0150</td>
+  <td><b>RIGHT:</b> 0x7976fcfe01d0</td>
 </tr>
 </table>>];
-n0x7452b8fe0150 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0150</td>
+n0x7976fcfe0150 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0150</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -143,8 +143,8 @@ n0x7452b8fe0150 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe01d0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe01d0</td>
+n0x7976fcfe01d0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe01d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -154,23 +154,23 @@ n0x7452b8fe01d0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0190 -> n0x7452b8fe0150;
-n0x7452b8fe0190 -> n0x7452b8fe01d0;
-n0x7452b8fe1e10 -> n0x7452b8fe00d0;
-n0x7452b8fe1e10 -> n0x7452b8fe0190;
-n0x7452b8fe0250 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0250</td>
+n0x7976fcfe0190 -> n0x7976fcfe0150;
+n0x7976fcfe0190 -> n0x7976fcfe01d0;
+n0x7976fcfe1e10 -> n0x7976fcfe00d0;
+n0x7976fcfe1e10 -> n0x7976fcfe0190;
+n0x7976fcfe0250 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0250</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0210</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0290</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0210</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0290</td>
 </tr>
 </table>>];
-n0x7452b8fe0210 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0210</td>
+n0x7976fcfe0210 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0210</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -180,8 +180,8 @@ n0x7452b8fe0210 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0290 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0290</td>
+n0x7976fcfe0290 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0290</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -191,23 +191,23 @@ n0x7452b8fe0290 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0250 -> n0x7452b8fe0210;
-n0x7452b8fe0250 -> n0x7452b8fe0290;
-n0x7452b8fe1e50 -> n0x7452b8fe1e10;
-n0x7452b8fe1e50 -> n0x7452b8fe0250;
-n0x7452b8fe0310 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0310</td>
+n0x7976fcfe0250 -> n0x7976fcfe0210;
+n0x7976fcfe0250 -> n0x7976fcfe0290;
+n0x7976fcfe1e50 -> n0x7976fcfe1e10;
+n0x7976fcfe1e50 -> n0x7976fcfe0250;
+n0x7976fcfe0310 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0310</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe02d0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0410</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe02d0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0410</td>
 </tr>
 </table>>];
-n0x7452b8fe02d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe02d0</td>
+n0x7976fcfe02d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe02d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -217,30 +217,30 @@ n0x7452b8fe02d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0410 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0410</td>
+n0x7976fcfe0410 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0410</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>-</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0390</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0510</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0390</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0510</td>
 </tr>
 </table>>];
-n0x7452b8fe0390 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0390</td>
+n0x7976fcfe0390 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0390</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>*</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0350</td>
-  <td><b>RIGHT:</b> 0x7452b8fe03d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0350</td>
+  <td><b>RIGHT:</b> 0x7976fcfe03d0</td>
 </tr>
 </table>>];
-n0x7452b8fe0350 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0350</td>
+n0x7976fcfe0350 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0350</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -250,8 +250,8 @@ n0x7452b8fe0350 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe03d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe03d0</td>
+n0x7976fcfe03d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe03d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -261,32 +261,32 @@ n0x7452b8fe03d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0390 -> n0x7452b8fe0350;
-n0x7452b8fe0390 -> n0x7452b8fe03d0;
-n0x7452b8fe0510 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0510</td>
+n0x7976fcfe0390 -> n0x7976fcfe0350;
+n0x7976fcfe0390 -> n0x7976fcfe03d0;
+n0x7976fcfe0510 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0510</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>*</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0490</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0550</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0490</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0550</td>
 </tr>
 </table>>];
-n0x7452b8fe0490 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0490</td>
+n0x7976fcfe0490 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0490</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>*</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0450</td>
-  <td><b>RIGHT:</b> 0x7452b8fe04d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0450</td>
+  <td><b>RIGHT:</b> 0x7976fcfe04d0</td>
 </tr>
 </table>>];
-n0x7452b8fe0450 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0450</td>
+n0x7976fcfe0450 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0450</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -296,8 +296,8 @@ n0x7452b8fe0450 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe04d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe04d0</td>
+n0x7976fcfe04d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe04d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -307,10 +307,10 @@ n0x7452b8fe04d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0490 -> n0x7452b8fe0450;
-n0x7452b8fe0490 -> n0x7452b8fe04d0;
-n0x7452b8fe0550 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0550</td>
+n0x7976fcfe0490 -> n0x7976fcfe0450;
+n0x7976fcfe0490 -> n0x7976fcfe04d0;
+n0x7976fcfe0550 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0550</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -320,38 +320,38 @@ n0x7452b8fe0550 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0510 -> n0x7452b8fe0490;
-n0x7452b8fe0510 -> n0x7452b8fe0550;
-n0x7452b8fe0410 -> n0x7452b8fe0390;
-n0x7452b8fe0410 -> n0x7452b8fe0510;
-n0x7452b8fe0310 -> n0x7452b8fe02d0;
-n0x7452b8fe0310 -> n0x7452b8fe0410;
-n0x7452b8fe1e90 -> n0x7452b8fe1e50;
-n0x7452b8fe1e90 -> n0x7452b8fe0310;
-n0x7452b8fe0590 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0590</td>
+n0x7976fcfe0510 -> n0x7976fcfe0490;
+n0x7976fcfe0510 -> n0x7976fcfe0550;
+n0x7976fcfe0410 -> n0x7976fcfe0390;
+n0x7976fcfe0410 -> n0x7976fcfe0510;
+n0x7976fcfe0310 -> n0x7976fcfe02d0;
+n0x7976fcfe0310 -> n0x7976fcfe0410;
+n0x7976fcfe1e90 -> n0x7976fcfe1e50;
+n0x7976fcfe1e90 -> n0x7976fcfe0310;
+n0x7976fcfe0590 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0590</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Крысить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1ed0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe2010</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1ed0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe2010</td>
 </tr>
 </table>>];
-n0x7452b8fe1ed0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1ed0</td>
+n0x7976fcfe1ed0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1ed0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>сильнее</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0610</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0690</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0610</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0690</td>
 </tr>
 </table>>];
-n0x7452b8fe0610 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0610</td>
+n0x7976fcfe0610 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0610</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -361,8 +361,8 @@ n0x7452b8fe0610 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0690 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0690</td>
+n0x7976fcfe0690 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0690</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -372,54 +372,54 @@ n0x7452b8fe0690 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1ed0 -> n0x7452b8fe0610;
-n0x7452b8fe1ed0 -> n0x7452b8fe0690;
-n0x7452b8fe2010 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2010</td>
+n0x7976fcfe1ed0 -> n0x7976fcfe0610;
+n0x7976fcfe1ed0 -> n0x7976fcfe0690;
+n0x7976fcfe2010 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2010</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1fd0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1290</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1fd0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1290</td>
 </tr>
 </table>>];
-n0x7452b8fe1fd0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1fd0</td>
+n0x7976fcfe1fd0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1fd0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1f90</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1150</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1f90</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1150</td>
 </tr>
 </table>>];
-n0x7452b8fe1f90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1f90</td>
+n0x7976fcfe1f90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1f90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0790</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0c90</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0790</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0c90</td>
 </tr>
 </table>>];
-n0x7452b8fe0790 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0790</td>
+n0x7976fcfe0790 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0790</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0750</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0ad0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0750</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0ad0</td>
 </tr>
 </table>>];
-n0x7452b8fe0750 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0750</td>
+n0x7976fcfe0750 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0750</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -429,41 +429,41 @@ n0x7452b8fe0750 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0ad0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0ad0</td>
+n0x7976fcfe0ad0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0ad0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>/</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0890</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0b90</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0890</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0b90</td>
 </tr>
 </table>>];
-n0x7452b8fe0890 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0890</td>
+n0x7976fcfe0890 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0890</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>+</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0810</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0910</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0810</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0910</td>
 </tr>
 </table>>];
-n0x7452b8fe0810 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0810</td>
+n0x7976fcfe0810 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0810</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>-</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1f10</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0850</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1f10</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0850</td>
 </tr>
 </table>>];
-n0x7452b8fe1f10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1f10</td>
+n0x7976fcfe1f10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1f10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -473,8 +473,8 @@ n0x7452b8fe1f10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0850 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0850</td>
+n0x7976fcfe0850 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0850</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -484,21 +484,21 @@ n0x7452b8fe0850 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0810 -> n0x7452b8fe1f10;
-n0x7452b8fe0810 -> n0x7452b8fe0850;
-n0x7452b8fe0910 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0910</td>
+n0x7976fcfe0810 -> n0x7976fcfe1f10;
+n0x7976fcfe0810 -> n0x7976fcfe0850;
+n0x7976fcfe0910 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0910</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>^</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe08d0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe09d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe08d0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe09d0</td>
 </tr>
 </table>>];
-n0x7452b8fe08d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe08d0</td>
+n0x7976fcfe08d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe08d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -508,19 +508,19 @@ n0x7452b8fe08d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe09d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe09d0</td>
+n0x7976fcfe09d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe09d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>/</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0990</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0a10</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0990</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0a10</td>
 </tr>
 </table>>];
-n0x7452b8fe0990 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0990</td>
+n0x7976fcfe0990 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0990</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -530,8 +530,8 @@ n0x7452b8fe0990 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0a10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0a10</td>
+n0x7976fcfe0a10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0a10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -541,25 +541,25 @@ n0x7452b8fe0a10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe09d0 -> n0x7452b8fe0990;
-n0x7452b8fe09d0 -> n0x7452b8fe0a10;
-n0x7452b8fe0910 -> n0x7452b8fe08d0;
-n0x7452b8fe0910 -> n0x7452b8fe09d0;
-n0x7452b8fe0890 -> n0x7452b8fe0810;
-n0x7452b8fe0890 -> n0x7452b8fe0910;
-n0x7452b8fe0b90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0b90</td>
+n0x7976fcfe09d0 -> n0x7976fcfe0990;
+n0x7976fcfe09d0 -> n0x7976fcfe0a10;
+n0x7976fcfe0910 -> n0x7976fcfe08d0;
+n0x7976fcfe0910 -> n0x7976fcfe09d0;
+n0x7976fcfe0890 -> n0x7976fcfe0810;
+n0x7976fcfe0890 -> n0x7976fcfe0910;
+n0x7976fcfe0b90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0b90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>*</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0b50</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0bd0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0b50</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0bd0</td>
 </tr>
 </table>>];
-n0x7452b8fe0b50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0b50</td>
+n0x7976fcfe0b50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0b50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -569,8 +569,8 @@ n0x7452b8fe0b50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0bd0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0bd0</td>
+n0x7976fcfe0bd0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0bd0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -580,25 +580,25 @@ n0x7452b8fe0bd0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0b90 -> n0x7452b8fe0b50;
-n0x7452b8fe0b90 -> n0x7452b8fe0bd0;
-n0x7452b8fe0ad0 -> n0x7452b8fe0890;
-n0x7452b8fe0ad0 -> n0x7452b8fe0b90;
-n0x7452b8fe0790 -> n0x7452b8fe0750;
-n0x7452b8fe0790 -> n0x7452b8fe0ad0;
-n0x7452b8fe0c90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0c90</td>
+n0x7976fcfe0b90 -> n0x7976fcfe0b50;
+n0x7976fcfe0b90 -> n0x7976fcfe0bd0;
+n0x7976fcfe0ad0 -> n0x7976fcfe0890;
+n0x7976fcfe0ad0 -> n0x7976fcfe0b90;
+n0x7976fcfe0790 -> n0x7976fcfe0750;
+n0x7976fcfe0790 -> n0x7976fcfe0ad0;
+n0x7976fcfe0c90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0c90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0c50</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0fd0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0c50</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0fd0</td>
 </tr>
 </table>>];
-n0x7452b8fe0c50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0c50</td>
+n0x7976fcfe0c50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0c50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -608,41 +608,41 @@ n0x7452b8fe0c50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0fd0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0fd0</td>
+n0x7976fcfe0fd0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0fd0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>/</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0d90</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1090</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0d90</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1090</td>
 </tr>
 </table>>];
-n0x7452b8fe0d90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0d90</td>
+n0x7976fcfe0d90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0d90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>-</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0d10</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0e10</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0d10</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0e10</td>
 </tr>
 </table>>];
-n0x7452b8fe0d10 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0d10</td>
+n0x7976fcfe0d10 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0d10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>-</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1f50</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0d50</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1f50</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0d50</td>
 </tr>
 </table>>];
-n0x7452b8fe1f50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1f50</td>
+n0x7976fcfe1f50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1f50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -652,8 +652,8 @@ n0x7452b8fe1f50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0d50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0d50</td>
+n0x7976fcfe0d50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0d50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -663,21 +663,21 @@ n0x7452b8fe0d50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0d10 -> n0x7452b8fe1f50;
-n0x7452b8fe0d10 -> n0x7452b8fe0d50;
-n0x7452b8fe0e10 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0e10</td>
+n0x7976fcfe0d10 -> n0x7976fcfe1f50;
+n0x7976fcfe0d10 -> n0x7976fcfe0d50;
+n0x7976fcfe0e10 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0e10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>^</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0dd0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0ed0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0dd0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0ed0</td>
 </tr>
 </table>>];
-n0x7452b8fe0dd0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0dd0</td>
+n0x7976fcfe0dd0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0dd0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -687,19 +687,19 @@ n0x7452b8fe0dd0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0ed0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0ed0</td>
+n0x7976fcfe0ed0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0ed0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>/</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe0e90</td>
-  <td><b>RIGHT:</b> 0x7452b8fe0f10</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe0e90</td>
+  <td><b>RIGHT:</b> 0x7976fcfe0f10</td>
 </tr>
 </table>>];
-n0x7452b8fe0e90 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0e90</td>
+n0x7976fcfe0e90 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0e90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -709,8 +709,8 @@ n0x7452b8fe0e90 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0f10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe0f10</td>
+n0x7976fcfe0f10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe0f10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -720,25 +720,25 @@ n0x7452b8fe0f10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe0ed0 -> n0x7452b8fe0e90;
-n0x7452b8fe0ed0 -> n0x7452b8fe0f10;
-n0x7452b8fe0e10 -> n0x7452b8fe0dd0;
-n0x7452b8fe0e10 -> n0x7452b8fe0ed0;
-n0x7452b8fe0d90 -> n0x7452b8fe0d10;
-n0x7452b8fe0d90 -> n0x7452b8fe0e10;
-n0x7452b8fe1090 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1090</td>
+n0x7976fcfe0ed0 -> n0x7976fcfe0e90;
+n0x7976fcfe0ed0 -> n0x7976fcfe0f10;
+n0x7976fcfe0e10 -> n0x7976fcfe0dd0;
+n0x7976fcfe0e10 -> n0x7976fcfe0ed0;
+n0x7976fcfe0d90 -> n0x7976fcfe0d10;
+n0x7976fcfe0d90 -> n0x7976fcfe0e10;
+n0x7976fcfe1090 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1090</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>*</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1050</td>
-  <td><b>RIGHT:</b> 0x7452b8fe10d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1050</td>
+  <td><b>RIGHT:</b> 0x7976fcfe10d0</td>
 </tr>
 </table>>];
-n0x7452b8fe1050 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1050</td>
+n0x7976fcfe1050 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1050</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -748,8 +748,8 @@ n0x7452b8fe1050 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe10d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe10d0</td>
+n0x7976fcfe10d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe10d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -759,27 +759,27 @@ n0x7452b8fe10d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1090 -> n0x7452b8fe1050;
-n0x7452b8fe1090 -> n0x7452b8fe10d0;
-n0x7452b8fe0fd0 -> n0x7452b8fe0d90;
-n0x7452b8fe0fd0 -> n0x7452b8fe1090;
-n0x7452b8fe0c90 -> n0x7452b8fe0c50;
-n0x7452b8fe0c90 -> n0x7452b8fe0fd0;
-n0x7452b8fe1f90 -> n0x7452b8fe0790;
-n0x7452b8fe1f90 -> n0x7452b8fe0c90;
-n0x7452b8fe1150 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1150</td>
+n0x7976fcfe1090 -> n0x7976fcfe1050;
+n0x7976fcfe1090 -> n0x7976fcfe10d0;
+n0x7976fcfe0fd0 -> n0x7976fcfe0d90;
+n0x7976fcfe0fd0 -> n0x7976fcfe1090;
+n0x7976fcfe0c90 -> n0x7976fcfe0c50;
+n0x7976fcfe0c90 -> n0x7976fcfe0fd0;
+n0x7976fcfe1f90 -> n0x7976fcfe0790;
+n0x7976fcfe1f90 -> n0x7976fcfe0c90;
+n0x7976fcfe1150 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1150</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Задеанонить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1210</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1210</td>
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1210 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1210</td>
+n0x7976fcfe1210 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1210</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -789,22 +789,22 @@ n0x7452b8fe1210 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1150 -> n0x7452b8fe1210;
-n0x7452b8fe1fd0 -> n0x7452b8fe1f90;
-n0x7452b8fe1fd0 -> n0x7452b8fe1150;
-n0x7452b8fe1290 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1290</td>
+n0x7976fcfe1150 -> n0x7976fcfe1210;
+n0x7976fcfe1fd0 -> n0x7976fcfe1f90;
+n0x7976fcfe1fd0 -> n0x7976fcfe1150;
+n0x7976fcfe1290 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1290</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Задеанонить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1350</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1350</td>
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1350 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1350</td>
+n0x7976fcfe1350 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1350</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -814,37 +814,37 @@ n0x7452b8fe1350 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1290 -> n0x7452b8fe1350;
-n0x7452b8fe2010 -> n0x7452b8fe1fd0;
-n0x7452b8fe2010 -> n0x7452b8fe1290;
-n0x7452b8fe0590 -> n0x7452b8fe1ed0;
-n0x7452b8fe0590 -> n0x7452b8fe2010;
-n0x7452b8fe2050 -> n0x7452b8fe1e90;
-n0x7452b8fe2050 -> n0x7452b8fe0590;
-n0x7452b8fe1410 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1410</td>
+n0x7976fcfe1290 -> n0x7976fcfe1350;
+n0x7976fcfe2010 -> n0x7976fcfe1fd0;
+n0x7976fcfe2010 -> n0x7976fcfe1290;
+n0x7976fcfe0590 -> n0x7976fcfe1ed0;
+n0x7976fcfe0590 -> n0x7976fcfe2010;
+n0x7976fcfe2050 -> n0x7976fcfe1e90;
+n0x7976fcfe2050 -> n0x7976fcfe0590;
+n0x7976fcfe1410 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1410</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Крысить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe2090</td>
-  <td><b>RIGHT:</b> 0x7452b8fe2110</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe2090</td>
+  <td><b>RIGHT:</b> 0x7976fcfe2110</td>
 </tr>
 </table>>];
-n0x7452b8fe2090 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2090</td>
+n0x7976fcfe2090 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2090</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>такой же как</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1490</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1510</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1490</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1510</td>
 </tr>
 </table>>];
-n0x7452b8fe1490 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1490</td>
+n0x7976fcfe1490 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1490</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -854,8 +854,8 @@ n0x7452b8fe1490 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1510 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1510</td>
+n0x7976fcfe1510 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1510</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -865,32 +865,32 @@ n0x7452b8fe1510 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe2090 -> n0x7452b8fe1490;
-n0x7452b8fe2090 -> n0x7452b8fe1510;
-n0x7452b8fe2110 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2110</td>
+n0x7976fcfe2090 -> n0x7976fcfe1490;
+n0x7976fcfe2090 -> n0x7976fcfe1510;
+n0x7976fcfe2110 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2110</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1610</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1850</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1610</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1850</td>
 </tr>
 </table>>];
-n0x7452b8fe1610 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1610</td>
+n0x7976fcfe1610 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1610</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>купил пассивку</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe15d0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe16d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe15d0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe16d0</td>
 </tr>
 </table>>];
-n0x7452b8fe15d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe15d0</td>
+n0x7976fcfe15d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe15d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -900,30 +900,30 @@ n0x7452b8fe15d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe16d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe16d0</td>
+n0x7976fcfe16d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe16d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>/</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1650</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1790</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1650</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1790</td>
 </tr>
 </table>>];
-n0x7452b8fe1650 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1650</td>
+n0x7976fcfe1650 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1650</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>-</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe20d0</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1690</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe20d0</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1690</td>
 </tr>
 </table>>];
-n0x7452b8fe20d0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe20d0</td>
+n0x7976fcfe20d0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe20d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -933,8 +933,8 @@ n0x7452b8fe20d0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1690 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1690</td>
+n0x7976fcfe1690 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1690</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -944,21 +944,21 @@ n0x7452b8fe1690 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1650 -> n0x7452b8fe20d0;
-n0x7452b8fe1650 -> n0x7452b8fe1690;
-n0x7452b8fe1790 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1790</td>
+n0x7976fcfe1650 -> n0x7976fcfe20d0;
+n0x7976fcfe1650 -> n0x7976fcfe1690;
+n0x7976fcfe1790 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1790</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>*</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1750</td>
-  <td><b>RIGHT:</b> 0x7452b8fe17d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1750</td>
+  <td><b>RIGHT:</b> 0x7976fcfe17d0</td>
 </tr>
 </table>>];
-n0x7452b8fe1750 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1750</td>
+n0x7976fcfe1750 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1750</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -968,8 +968,8 @@ n0x7452b8fe1750 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe17d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe17d0</td>
+n0x7976fcfe17d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe17d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -979,25 +979,25 @@ n0x7452b8fe17d0 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1790 -> n0x7452b8fe1750;
-n0x7452b8fe1790 -> n0x7452b8fe17d0;
-n0x7452b8fe16d0 -> n0x7452b8fe1650;
-n0x7452b8fe16d0 -> n0x7452b8fe1790;
-n0x7452b8fe1610 -> n0x7452b8fe15d0;
-n0x7452b8fe1610 -> n0x7452b8fe16d0;
-n0x7452b8fe1850 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1850</td>
+n0x7976fcfe1790 -> n0x7976fcfe1750;
+n0x7976fcfe1790 -> n0x7976fcfe17d0;
+n0x7976fcfe16d0 -> n0x7976fcfe1650;
+n0x7976fcfe16d0 -> n0x7976fcfe1790;
+n0x7976fcfe1610 -> n0x7976fcfe15d0;
+n0x7976fcfe1610 -> n0x7976fcfe16d0;
+n0x7976fcfe1850 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1850</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Задеанонить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1910</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1910</td>
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1910 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1910</td>
+n0x7976fcfe1910 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1910</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -1007,37 +1007,37 @@ n0x7452b8fe1910 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1850 -> n0x7452b8fe1910;
-n0x7452b8fe2110 -> n0x7452b8fe1610;
-n0x7452b8fe2110 -> n0x7452b8fe1850;
-n0x7452b8fe1410 -> n0x7452b8fe2090;
-n0x7452b8fe1410 -> n0x7452b8fe2110;
-n0x7452b8fe2150 -> n0x7452b8fe2050;
-n0x7452b8fe2150 -> n0x7452b8fe1410;
-n0x7452b8fe19d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe19d0</td>
+n0x7976fcfe1850 -> n0x7976fcfe1910;
+n0x7976fcfe2110 -> n0x7976fcfe1610;
+n0x7976fcfe2110 -> n0x7976fcfe1850;
+n0x7976fcfe1410 -> n0x7976fcfe2090;
+n0x7976fcfe1410 -> n0x7976fcfe2110;
+n0x7976fcfe2150 -> n0x7976fcfe2050;
+n0x7976fcfe2150 -> n0x7976fcfe1410;
+n0x7976fcfe19d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe19d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Крысить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe2190</td>
-  <td><b>RIGHT:</b> 0x7452b8fe21d0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe2190</td>
+  <td><b>RIGHT:</b> 0x7976fcfe21d0</td>
 </tr>
 </table>>];
-n0x7452b8fe2190 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe2190</td>
+n0x7976fcfe2190 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe2190</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>слабее</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1a50</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1ad0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1a50</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1ad0</td>
 </tr>
 </table>>];
-n0x7452b8fe1a50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1a50</td>
+n0x7976fcfe1a50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1a50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>VAR</b></td>
 </tr>
@@ -1047,8 +1047,8 @@ n0x7452b8fe1a50 [fillcolor="#efc87f", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1ad0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1ad0</td>
+n0x7976fcfe1ad0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1ad0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -1058,32 +1058,32 @@ n0x7452b8fe1ad0 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe2190 -> n0x7452b8fe1a50;
-n0x7452b8fe2190 -> n0x7452b8fe1ad0;
-n0x7452b8fe21d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe21d0</td>
+n0x7976fcfe2190 -> n0x7976fcfe1a50;
+n0x7976fcfe2190 -> n0x7976fcfe1ad0;
+n0x7976fcfe21d0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe21d0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>;</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1b90</td>
-  <td><b>RIGHT:</b> 0x7452b8fe1cd0</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1b90</td>
+  <td><b>RIGHT:</b> 0x7976fcfe1cd0</td>
 </tr>
 </table>>];
-n0x7452b8fe1b90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1b90</td>
+n0x7976fcfe1b90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1b90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Задеанонить</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1c50</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1c50</td>
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1c50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1c50</td>
+n0x7976fcfe1c50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1c50</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -1093,20 +1093,20 @@ n0x7452b8fe1c50 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1b90 -> n0x7452b8fe1c50;
-n0x7452b8fe1cd0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1cd0</td>
+n0x7976fcfe1b90 -> n0x7976fcfe1c50;
+n0x7976fcfe1cd0 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1cd0</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>Выйти в лобби вместе с</b></td>
 </tr>
-<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7452b8fe1d10</td>
+<tr>  <td border="1" sides="r"><b>LEFT:</b> 0x7976fcfe1d10</td>
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1d10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1d10</td>
+n0x7976fcfe1d10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1d10</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>NUM</b></td>
 </tr>
@@ -1116,15 +1116,15 @@ n0x7452b8fe1d10 [fillcolor="#7bcae3", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe1cd0 -> n0x7452b8fe1d10;
-n0x7452b8fe21d0 -> n0x7452b8fe1b90;
-n0x7452b8fe21d0 -> n0x7452b8fe1cd0;
-n0x7452b8fe19d0 -> n0x7452b8fe2190;
-n0x7452b8fe19d0 -> n0x7452b8fe21d0;
-n0x7452b8fe2210 -> n0x7452b8fe2150;
-n0x7452b8fe2210 -> n0x7452b8fe19d0;
-n0x7452b8fe1d90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
-<tr>  <td colspan="2" border="1" sides="b">0x7452b8fe1d90</td>
+n0x7976fcfe1cd0 -> n0x7976fcfe1d10;
+n0x7976fcfe21d0 -> n0x7976fcfe1b90;
+n0x7976fcfe21d0 -> n0x7976fcfe1cd0;
+n0x7976fcfe19d0 -> n0x7976fcfe2190;
+n0x7976fcfe19d0 -> n0x7976fcfe21d0;
+n0x7976fcfe2210 -> n0x7976fcfe2150;
+n0x7976fcfe2210 -> n0x7976fcfe19d0;
+n0x7976fcfe1d90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" cellspacing="0" cellpadding="4">
+<tr>  <td colspan="2" border="1" sides="b">0x7976fcfe1d90</td>
 </tr>
 <tr>  <td colspan="2" border="1" sides="b"><b>OPER</b></td>
 </tr>
@@ -1134,6 +1134,6 @@ n0x7452b8fe1d90 [fillcolor="#a094ef", label=<<table border="0" cellborder="0" ce
   <td><b>RIGHT:</b> (nil)</td>
 </tr>
 </table>>];
-n0x7452b8fe2250 -> n0x7452b8fe2210;
-n0x7452b8fe2250 -> n0x7452b8fe1d90;
+n0x7976fcfe2250 -> n0x7976fcfe2210;
+n0x7976fcfe2250 -> n0x7976fcfe1d90;
 }
