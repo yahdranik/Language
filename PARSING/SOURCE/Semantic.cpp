@@ -16,7 +16,6 @@ scope_t* get_current_scope(scope_table_t* table)
     return &table->scopes[current_id];
 }
 
-
 scope_table_error_t scope_realloc(scope_table_t* table)
 {
     if (table == NULL)
@@ -319,10 +318,30 @@ scope_table_error_t scope_table_add_variable(scope_table_t* table, const char* n
     variable_t* new_variable = &current_scope->variables[current_scope->variables_size];
 
     new_variable->name = new_name;
-    new_variable->ram_address = SEMANTIC_POISON_ID;
+    new_variable->offset = SEMANTIC_POISON_ID;
+    new_variable->function_scope_id = SEMANTIC_POISON_ID;
+
+    for (size_t i = table->scope_stack.size; i > 0; i--)
+    {
+        scope_id_t scope_id = table->scope_stack.data[i - 1];
+
+        if (scope_id >= table->scopes_size)
+        {
+            table->error |= SCOPE_TABLE_INCORRECT_SCOPE;
+            free(new_name);
+            new_variable->name = NULL;
+            return SCOPE_TABLE_ERROR;
+        }
+
+        scope_t* scope = &table->scopes[scope_id];
+        if (scope->type == SCOPE_FUNCTION)
+        {
+            new_variable->function_scope_id = scope_id;
+            break;
+        }
+    }
 
     current_scope->variables_size++;
 
     return SCOPE_TABLE_SUCCESS;
 }
-

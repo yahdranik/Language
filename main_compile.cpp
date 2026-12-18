@@ -23,7 +23,6 @@ int main()
         printf("Reading from file to buffer failed\n");
         return -1;
     }
-
     fclose(code);
 
     tokens_t tokens = {};
@@ -34,16 +33,8 @@ int main()
     scope_table_init(&tree.scope_table);
     General(&tree, &tokens);
     destroy_tokens(&tree, &tokens);
+    assembler_tree(&tree, "OUTPUT/quadratic.asm");
 
-    if (assembler_tree(&tree, "OUTPUT/quadratic.asm") == TREE_ERROR)
-    {
-        printf("Backend failed\n");
-
-        tree_destroy(&tree);
-        free(buffer);
-
-        return -1;
-    }
     scope_table_destroy(&tree.scope_table);
     tree_destroy(&tree);
     free(buffer);

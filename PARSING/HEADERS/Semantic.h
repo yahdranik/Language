@@ -15,7 +15,8 @@ typedef size_t scope_id_t;
 struct variable_t
 {
     char* name;
-    size_t ram_address;
+    size_t offset;
+    scope_id_t function_scope_id;
 };
 
 enum scope_type_t
@@ -70,7 +71,7 @@ scope_id_t scope_table_add(scope_table_t* table, scope_type_t type);
 scope_table_error_t scope_table_leave(scope_table_t* table);
 scope_table_error_t scope_table_add_variable(scope_table_t* table, const char* name);
 scope_table_error_t scope_table_find_variable(scope_table_t* table, const char* name, variable_t** found_variable);
-
+variable_t* find_variable_in_scope(scope_t* scope, const char* name);
 
 #define SEMANTIC_ENTER_SCOPE(table, type) if (scope_table_add(table, type) == SEMANTIC_POISON_ID) return NULL;
 #define SEMANTIC_LEAVE_SCOPE(table) if (scope_table_leave(table) == SCOPE_TABLE_ERROR) return NULL;
